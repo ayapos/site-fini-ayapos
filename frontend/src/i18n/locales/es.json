@@ -1,0 +1,1284 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "pos": "Sistemas POS",
+    "digital": "Soluciones Digitales",
+    "ayapay": "AyaPay",
+    "pricing": "Precios",
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "demo": "Solicitar una demostración",
+    "it_services": "Desarrollo IT",
+    "pos_dropdown": {
+      "restaurant_cafe": "Restaurante & Café",
+      "management_tools": "Herramientas de Gestión",
+      "restaurant_pos": "Sistema POS Restaurante",
+      "self_order_kiosk": "Kiosco de Autopedido",
+      "order_system": "Sistema de Pedidos",
+      "waiter_terminal": "Terminal Camarero",
+      "mobile_order_app": "App Pedido Móvil",
+      "robot_waiter": "Camarero Robot",
+      "delivery_management": "Gestión de Entregas",
+      "web_portal": "Portal Web",
+      "mobile_reports": "Informes Móviles",
+      "stock_management": "Gestión de Stock",
+      "centralized_management": "Gestión Centralizada",
+      "hardware_devices": "Dispositivos Hardware"
+    }
+  },
+  "hero": {
+    "title": "Soluciones POS y de Pago de Nueva Generación",
+    "subtitle": "Restaurantes, cafés, hoteles, mercados y cadenas de empresas - Sistemas POS innovadores con terminales de pago integrados",
+    "cta": "Descubrir nuestras soluciones",
+    "cta_secondary": "Ver los precios"
+  },
+  "features": {
+    "title": "Todo lo que necesitas para tener éxito",
+    "pos_title": "Sistema POS Completo",
+    "pos_desc": "Gestiona tus ventas, inventarios e informes en tiempo real desde cualquier lugar",
+    "payment_title": "Terminales de Pago",
+    "payment_desc": "Soluciones de pago seguras y rápidas para todo tipo de transacciones",
+    "digital_title": "Menús Digitales",
+    "digital_desc": "Códigos QR, tabletas y quioscos para una experiencia moderna del cliente",
+    "reports_title": "Informes & Analíticas",
+    "reports_desc": "Sigue tu rendimiento con paneles de control intuitivos"
+  },
+  "pos": {
+    "title": "Sistemas POS Profesionales",
+    "subtitle": "Elige la solución POS adecuada para tu negocio",
+    "premium": {
+      "name": "Premium POS",
+      "tagline": "Control total, potencia máxima",
+      "desc": "Para cadenas de restaurantes, centros comerciales y empresas de alto volumen",
+      "price": "1049€",
+      "period": "por mes"
+    },
+    "tablet": {
+      "name": "Tablet POS",
+      "tagline": "Compacto y económico",
+      "desc": "Para pequeños restaurantes, cadenas de cafés y pastelerías",
+      "price": "699€",
+      "period": "por mes"
+    },
+    "web": {
+      "name": "Web POS",
+      "tagline": "Inicio rápido, tu propio dispositivo",
+      "desc": "Para nuevas empresas, cafés y quioscos",
+      "price": "525€",
+      "period": "por mes"
+    },
+    "mobile": {
+      "name": "Mobile POS",
+      "tagline": "Móvil y portátil",
+      "desc": "Para ventas en el campo, vendedores ambulantes y eventos",
+      "price": "349€",
+      "period": "por mes"
+    }
+  },
+  "ayapay": {
+    "title": "AyaPay - Terminales de Pago",
+    "subtitle": "Soluciones de pago profesionales para todas las necesidades",
+    "hero_text": "Acepta todos los modos de pago con nuestros terminales de nueva generación",
+    "terminals_title": "Nuestros Terminales de Pago",
+    "smartpos_a77": {
+      "name": "SmartPOS A77",
+      "tagline": "Compacto y ligero",
+      "desc": "Terminal portátil con pantalla táctil y conexión 4G"
+    },
+    "smartpos_a920": {
+      "name": "SmartPOS A920",
+      "tagline": "Inteligente y rápido",
+      "desc": "Terminal inteligente con impresora integrada y gran pantalla"
+    },
+    "deskpos_q80": {
+      "name": "Desk POS Q80",
+      "tagline": "Fijo y práctico",
+      "desc": "Terminal de mostrador con soporte y máxima estabilidad"
+    },
+    "softpos": {
+      "name": "Tap to Pay iPhone",
+      "tagline": "Pago sin terminal",
+      "desc": "Transforma tu iPhone en terminal de pago"
+    },
+    "features_title": "Características principales",
+    "feature_1": "Aceptación de todas las tarjetas",
+    "feature_2": "Pagos sin contacto NFC",
+    "feature_3": "Conexión WiFi y 4G",
+    "feature_4": "Recibos digitales e impresos",
+    "feature_5": "Seguridad PCI-DSS",
+    "feature_6": "Integración POS completa"
+  },
+  "pricing": {
+    "title": "Tarifas Transparentes",
+    "subtitle": "Elige el plan que mejor se adapte a tus necesidades",
+    "monthly": "Mensual",
+    "yearly": "Anual",
+    "save": "Ahorra un 20%",
+    "cta": "Comenzar",
+    "features": "Características incluidas"
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "subtitle": "Completa el formulario y nos pondremos en contacto contigo rápidamente",
+    "name": "Nombre de la empresa",
+    "type": "Tipo de empresa",
+    "phone": "Teléfono",
+    "email": "Email",
+    "city": "Ciudad",
+    "message": "Mensaje",
+    "submit": "Obtener un presupuesto gratuito",
+    "success": "¡Gracias! Nos pondremos en contacto contigo pronto.",
+    "error": "Ocurrió un error. Por favor, inténtalo de nuevo."
+  },
+  "footer": {
+    "tagline": "Soluciones POS y de Pago de Nueva Generación",
+    "rights": "Todos los derechos reservados",
+    "company": "Empresa",
+    "products": "Productos",
+    "support": "Soporte"
+  },
+  "robotWaiter": {
+    "hero": {
+      "badge": "SOLUCIONES DE SERVICIO DE NUEVA GENERACIÓN",
+      "title": "Sistema de Camarero Robot",
+      "subtitle": "Sistema de camarero robot de nueva generación para empresas innovadoras y pioneras",
+      "cta": "Solicitar un presupuesto"
+    },
+    "benefits": {
+      "mainTitle": "Camareros robots para clientes satisfechos",
+      "mainSubtitle": "Los camareros robots alivian la carga de trabajo de su empresa y permiten al personal proporcionar un servicio más eficiente",
+      "experience": {
+        "title": "Experiencia única",
+        "description": "Ofrezca a sus clientes un nuevo concepto refrescante al que no están acostumbrados. Impresione a sus clientes con características interactivas creando una experiencia futurista y única."
+      },
+      "contactless": {
+        "title": "Entrega de pedidos sin contacto",
+        "description": "Gracias al sistema de distribución de bandejas por robot camarero AyaPos, ahora prestamos más atención a las normas de higiene. Deje que los robots camareros traigan los pedidos a la mesa."
+      },
+      "profitability": {
+        "title": "Aumente la rentabilidad",
+        "description": "Aumente la rentabilidad de su empresa gracias a los sistemas de camareros robots. Al entregar los pedidos de sus clientes de manera rápida y sin errores, también incrementa el volumen de negocio de su empresa."
+      },
+      "efficiency": {
+        "title": "Servicio eficiente",
+        "description": "Extienda las horas de atención de su empresa gracias a los camareros robots y sirva a más clientes mientras reduce los errores de servicio."
+      }
+    },
+    "navigation": {
+      "badge": "TECNOLOGÍA AUTÓNOMA",
+      "title": "Sistema de Navegación Autónoma",
+      "description1": "Los sistemas de camareros robots utilizan sistemas de navegación autónoma para garantizar que sus camareros robots realicen entregas seguras y sin errores a las mesas de los clientes.",
+      "description2": "Los camareros robots detectan los obstáculos en su negocio gracias a sensores y tecnología de radar láser, evitando así colisiones. Ofrezca un servicio más seguro y sin errores en su negocio asegurando la seguridad de sus clientes.",
+      "cta": "Saber más"
+    },
+    "profitability": {
+      "badge": "RENTABILIDAD AUMENTADA",
+      "title": "Aumente la rentabilidad",
+      "description1": "Aumente la rentabilidad de su empresa gracias a los sistemas de camareros robots. Al entregar los pedidos de sus clientes de manera rápida y sin errores, también incrementa el volumen de negocio de su empresa.",
+      "description2": "Con los camareros robots, extienda las horas de atención de su empresa y atienda a más clientes.",
+      "stat1": "Reducción de costos de personal",
+      "stat2": "Servicio disponible"
+    },
+    "delivery": {
+      "title": "Sistema de Entrega Automática",
+      "subtitle": "Aumente la satisfacción y lealtad de los clientes de su empresa",
+      "speed": {
+        "title": "Entrega rápida y eficiente",
+        "description": "Entregue los pedidos de manera rápida y eficiente a los clientes con sistemas de entrega automáticos en bandejas, aumentando la satisfacción del cliente y el volumen de negocio de su empresa."
+      },
+      "accuracy": {
+        "title": "Menos errores",
+        "description": "Reduzca los errores de entrega al entregar los pedidos a las mesas correctas y proteja la reputación de su empresa al ofrecer un servicio de mejor calidad."
+      }
+    },
+    "technicalFeatures": {
+      "title": "Características Técnicas",
+      "subtitle": "Tecnología avanzada para un servicio óptimo"
+    },
+    "features": {
+      "navigation": {
+        "title": "Sistema de Navegación",
+        "description": "Los camareros robots AyaPos están equipados con láseres y sensores para evitar obstáculos en el negocio."
+      },
+      "capacity": {
+        "title": "Capacidad de Transporte",
+        "description": "Los dispositivos de entrega de bandejas AyaPos tienen una capacidad de transporte total de 40 kg, es decir, 10 kg por nivel."
+      },
+      "battery": {
+        "title": "Autonomía de Batería Duradera",
+        "description": "Los camareros robots AyaPos funcionan de manera continua durante 12 a 15 horas al día."
+      },
+      "speedLimit": {
+        "title": "Límite de Velocidad Inteligente",
+        "description": "Los camareros robots inteligentes ajustan su velocidad según la inclinación del suelo gracias a una función de límite de velocidad mejorada."
+      }
+    },
+    "gallery": {
+      "title": "Descubra nuestros Robots Camareros",
+      "subtitle": "Vea cómo nuestros robots pueden transformar su servicio",
+      "image1": "Robot camarero en acción",
+      "image2": "Entrega automática de bandejas",
+      "image3": "Servicio al cliente mejorado"
+    },
+    "cta": {
+      "title": "¿Listo para revolucionar su servicio?",
+      "subtitle": "Contáctenos para descubrir cómo nuestros robots camareros pueden mejorar su empresa",
+      "button": "Solicitar una demostración"
+    }
+  },
+  "deliveryManagement": {
+    "hero": {
+      "badge": "APLICACIÓN DE REPARTO",
+      "title": "Sistema de Gestión de Pedidos de Reparto",
+      "subtitle": "Planifique los pedidos, consulte los detalles, acepte pagos fácilmente",
+      "cta": "Solicitar un presupuesto"
+    },
+    "orderManagement": {
+      "badge": "GESTIÓN DE PEDIDOS",
+      "title": "¡Entregue los pedidos rápidamente!",
+      "subtitle": "Gestión AyaPos Reparto - Aplicación de Seguimiento de Pedidos"
+    },
+    "features": {
+      "orderDetails": {
+        "title": "Detalles del Pedido",
+        "description": "Puede consultar los detalles de los pedidos que le han sido asignados. De esta manera, puede minimizar los riesgos de error durante la entrega. Nadie quiere recibir un pastel mientras espera una pizza."
+      },
+      "mapView": {
+        "title": "Ver la ubicación en el mapa",
+        "description": "Con la aplicación Reparto, puede ver la ubicación donde debe entregar el pedido en el mapa. Así podrá determinar su ruta para llegar a la dirección correcta por el camino más corto."
+      },
+      "callCustomer": {
+        "title": "Llamar al cliente",
+        "description": "En caso de una situación desfavorable o si tiene preguntas sobre el pedido, puede llamar al cliente y comunicarse con él."
+      }
+    },
+    "payment": {
+      "badge": "PAGOS",
+      "title": "¡Acepte los pagos muy fácilmente!",
+      "subtitle": "Seguimiento AyaPos Reparto - Sistema de Gestión de Restaurante",
+      "cash": {
+        "title": "Pagos en efectivo",
+        "description": "Gracias al uso fácil de la aplicación Reparto, puede aceptar los pagos en efectivo de los pedidos con un solo toque."
+      },
+      "card": {
+        "title": "Pagos con tarjeta de crédito",
+        "description": "Con la infraestructura avanzada de la aplicación AyaPos Reparto, puede utilizar un código QR para aceptar pagos con tarjeta de crédito. Deje que su cliente escanee el código QR y el pago se realiza en cuestión de segundos."
+      },
+      "security": {
+        "title": "Infraestructura 100% segura",
+        "description": "Con un certificado SSL de 256 bits, todas sus transacciones y movimientos se realizan de forma segura."
+      }
+    },
+    "courier": {
+      "badge": "PARA REPARTIDORES",
+      "title": "¡Indispensable para los repartidores!",
+      "subtitle": "Gestión de Pedidos AyaPos - Software de Seguimiento de Reparto",
+      "reports": {
+        "title": "Consultar los informes diarios",
+        "description": "Con la aplicación AyaPos Reparto, puede obtener informes diarios de los repartidores. Puede obtener información sobre el número de pedidos, la distancia total, las duraciones y los pagos."
+      },
+      "status": {
+        "title": "Estados disponible y ocupado",
+        "description": "Con la aplicación Reparto, puede definir el estado del repartidor. Cuando no está disponible, puede seleccionar el estado 'Ocupa' y notificar a la empresa."
+      },
+      "notifications": {
+        "title": "Sonido de notificación de pedido",
+        "description": "Si activa el sonido de notificación a través de la aplicación, recibirá una notificación sonora cuando se le asigne un pedido. De esta manera, no se perderá los pedidos y podrá aumentar la satisfacción del cliente."
+      }
+    },
+    "systemFeatures": {
+      "title": "Características del Sistema",
+      "subtitle": "Todo lo que necesita para gestionar eficazmente sus entregas"
+    },
+    "system": {
+      "mobile": {
+        "title": "Sistema de Gestión Móvil",
+        "description": "AyaPos Manager es una aplicación de gestión móvil que le permite gestionar su empresa desde teléfonos iPhone y Android."
+      },
+      "cloud": {
+        "title": "Infraestructura en la Nube",
+        "description": "Gracias a la plataforma en la nube AyaPos Manager, gestione sus productos, ventas, inventarios y cuentas de clientes desde su bolsillo, acceda instantáneamente a los informes consolidados de sus sucursales."
+      },
+      "analytics": {
+        "title": "Informes y Análisis Avanzados",
+        "description": "Revise sus informes de fin de jornada, de ventas, de inventarios y de cuentas de clientes en tiempo real. Mejore el estado de su empresa comparando sus ventas con análisis visuales."
+      },
+      "accounts": {
+        "title": "Gestionar las Cuentas de Clientes",
+        "description": "Cree sus cuentas de clientes, haga seguimiento de sus deudas y obligaciones. Gestione a sus clientes revisando los movimientos de caja que han tenido lugar durante el día."
+      }
+    },
+    "tracking": {
+      "badge": "SEGUIMIENTO EN TIEMPO REAL",
+      "title": "Siga sus entregas en tiempo real",
+      "description1": "Con el sistema de seguimiento en tiempo real de AyaPos, puede rastrear la posición de sus repartidores en un mapa y monitorear el estado de todos sus pedidos.",
+      "description2": "Optimice sus rutas de entrega, reduzca los tiempos de espera y aumente la satisfacción del cliente gracias a un seguimiento preciso y en tiempo real.",
+      "feature1": "Seguimiento GPS en vivo",
+      "feature2": "Optimización de rutas",
+      "feature3": "Notificaciones automáticas"
+    },
+    "cta": {
+      "title": "¿Listo para optimizar sus entregas?",
+      "subtitle": "Contáctenos para descubrir cómo nuestro sistema de gestión de entregas puede mejorar su eficiencia",
+      "button": "Solicitar una demostración"
+    }
+  },
+  "webPortal": {
+    "hero": {
+      "badge": "PORTAL WEB AYAPOS",
+      "title": "Sistema de Gestión en Línea",
+      "subtitle": "Gestione de manera remota, acceda instantáneamente a los informes de ventas e inventarios",
+      "cta": "Solicitar un presupuesto"
+    },
+    "reportsSection": {
+      "badge": "INFORMES Y ANÁLISIS",
+      "title": "Acceda instantáneamente a sus informes",
+      "subtitle": "Informes de fin de jornada, ventas, personal, cuentas de clientes e inventarios disponibles al instante"
+    },
+    "reports": {
+      "instant": {
+        "title": "Informes instantáneos y periódicos",
+        "description": "El sistema de informes y análisis en línea AyaPos Portal presenta sus datos en forma de análisis visual además de informes instantáneos y periódicos, ayudándole a tomar las decisiones correctas y a desarrollar su negocio."
+      },
+      "central": {
+        "title": "Sistema de informes centralizado",
+        "description": "Gracias al sistema de gestión e informes centralizados AyaPos, puede gestionar todas sus sucursales desde una sola cuenta y consultar los informes consolidados y comparativos en la misma pantalla."
+      }
+    },
+    "remoteManagement": {
+      "badge": "GESTIÓN A DISTANCIA",
+      "title": "Gestione su empresa a distancia con AyaPos Portal",
+      "subtitle": "Gestione toda la información que define su empresa desde su oficina"
+    },
+    "management": {
+      "remote": {
+        "title": "Configuración a distancia, actualización automática",
+        "description": "Configure a distancia toda la información y parámetros de su empresa y dispositivos desde cualquier dispositivo conectado a Internet, actualícelos cuando desee. Agregue nuevos productos, modifique precios. Toda la información se transfiere automáticamente a sus tabletas y dispositivos POS."
+      },
+      "auto": {
+        "title": "Gestione sus sistemas POS desde un centro único",
+        "description": "AyaPos Portal es la solución de gestión centralizada que le permite gestionar a distancia con una sola cuenta el sistema de automatización de restaurante de su empresa."
+      },
+      "unified": {
+        "title": "Gestión unificada completa",
+        "description": "Incluyendo el sistema POS móvil, los menús de tabletas, los terminales de servidor, así como los sistemas de menú digital, de pedido móvil y de pago móvil que funcionan en los smartphones de sus clientes."
+      }
+    },
+    "dayEnd": {
+      "badge": "INFORMES DE FIN DE JORNADA",
+      "title": "Consulte sus informes de fin de jornada",
+      "description1": "Puede examinar cuántas ventas se han hecho en efectivo o con tarjeta de crédito durante el día, cuántos de sus clientes han recibido descuentos o los productos devueltos.",
+      "description2": "Con el potente menú de AyaPos Portal, acceda a los informes de fin de jornada, puede seguir los pagos en efectivo, por tarjeta de crédito o a cuenta realizados durante el día.",
+      "description3": "Sus informes se almacenan diariamente en la base de datos de AyaPos, puede acceder instantáneamente a sus informes de fin de jornada de cualquier fecha cuando lo desee."
+    },
+    "settings": {
+      "badge": "PARÁMETROS DEL SISTEMA",
+      "title": "Mejore su portal con los parámetros del sistema",
+      "subtitle": "Gestione mejor su empresa con numerosos parámetros",
+      "general": {
+        "title": "Parámetros generales",
+        "description": "Desde su portal, puede definir la moneda y el idioma de los productos que vende. Con los parámetros POS, puede seleccionar los tipos de pago, aplicar etiquetas de descuento. También puede organizar los parámetros de gestión de inventario a través de AyaPos Portal."
+      },
+      "order": {
+        "title": "Parámetros de pedido",
+        "description": "En la sección de parámetros de AyaPos Portal, puede activar sus pedidos para el pago y pedido en línea, definir su monto mínimo de pedido y sus tarifas de servicio, organizar la información necesaria para las ventas a través de plataformas de entrega."
+      }
+    },
+    "featuresGrid": {
+      "title": "Características",
+      "subtitle": "Todo lo que necesita para gestionar su empresa"
+    },
+    "features": {
+      "reports": {
+        "title": "Informes y Análisis Avanzados",
+        "description": "Examine sus informes de fin de jornada, de ventas, de inventario y de cuentas de clientes en tiempo real. Mejore la situación de su empresa comparando sus ventas con análisis visuales."
+      },
+      "management": {
+        "title": "Sistema de Gestión en Línea",
+        "description": "Con AyaPos Portal, puede gestionar su empresa a distancia con cualquier dispositivo conectado a Internet. Conéctese a AyaPos Portal y acceda a su información en cualquier momento, desde cualquier lugar."
+      },
+      "central": {
+        "title": "Sistema de Gestión Centralizada",
+        "description": "Gracias al sistema de gestión centralizada de AyaPos Portal, gestione sus productos, precios, personal e inventarios desde un centro único, acceda a los informes de ventas consolidadas de sus sucursales con una sola cuenta."
+      },
+      "compatible": {
+        "title": "Compatible con todos los Navegadores",
+        "description": "Puede acceder rápidamente a AyaPos Portal desde computadoras, tabletas o smartphones conectados a Internet y gestionar fácilmente sus sucursales al mismo tiempo."
+      }
+    },
+    "cta": {
+      "title": "¿Listo para gestionar su empresa en línea?",
+      "subtitle": "Contáctenos para descubrir cómo AyaPos Portal puede transformar su gestión",
+      "button": "Solicitar una demostración"
+    }
+  },
+  "mobileReports": {
+    "hero": {
+      "badge": "INFORMES MÓVILES AYAPOS",
+      "title": "Aplicación de Informes Móviles",
+      "subtitle": "Acceda instantáneamente a los informes de ventas y a los análisis visuales desde su bolsillo",
+      "cta": "Ver las demos"
+    },
+    "summarySection": {
+      "badge": "INFORMES RESUMIDOS",
+      "title": "Informes resumidos y gráficos visuales",
+      "subtitle": "Examine los informes resumidos y los análisis visuales sobre los productos más vendidos, el fin de día, el estado de la caja y los inventarios"
+    },
+    "summary": {
+      "bestSellers": {
+        "title": "Productos más vendidos",
+        "description": "Visualice en resumen los productos más vendidos en su empresa durante el día, aumente sus ventas organizando campañas y promociones sobre los productos objetivo."
+      },
+      "dayEnd": {
+        "title": "Informe de fin de jornada y de caja",
+        "description": "Acceda al resumen de su información de ventas y de ingresos de fin de jornada, a sus datos de pago en efectivo, divisas, tarjeta de crédito, tickets de restaurante, etc. en su caja."
+      },
+      "stock": {
+        "title": "Informes de inventario",
+        "description": "Examine el estado de inventario de sus productos, semi-productos y materias primas, verifique sus inventarios con las entradas/salidas de stock y los conteos de inventario."
+      },
+      "insights": {
+        "title": "Información resumida",
+        "description": "AyaPos Boss le presenta información como la ganancia promedio y el número de cubiertos realizados por su empresa en los últimos 7 días."
+      }
+    },
+    "productSection": {
+      "badge": "GESTIÓN DE PRODUCTOS",
+      "title": "Gestione sus productos con AyaPos Boss",
+      "subtitle": "Consulte todos los detalles de sus productos desde su aplicación móvil"
+    },
+    "products": {
+      "track": {
+        "title": "Siga sus productos",
+        "description": "Desde la aplicación AyaPos Boss, puede hacer clic en un producto para ver su foto, nombre, precio, código de barras, cantidad de calorías, tiempo de preparación, descripción, subcategorías e indicar si el producto está disponible o no."
+      },
+      "search": {
+        "title": "Búsqueda de productos",
+        "description": "En la página de productos de la aplicación AyaPos Boss, puede acceder a la pantalla de búsqueda haciendo clic en el botón de búsqueda en la esquina superior derecha. En esta área, puede acceder rápida y fácilmente a un producto escribiendo su nombre."
+      },
+      "design": {
+        "title": "Diseño simple y limpio",
+        "description": "La aplicación AyaPos Boss tiene un diseño extremadamente simple y limpio. Para no complicar la página de productos, mantiene esta estructura y le ofrece un espacio de trabajo más cómodo."
+      }
+    },
+    "business": {
+      "badge": "GESTIÓN DE EMPRESA",
+      "title": "¡Gestione su empresa desde su bolsillo con AyaPos Boss!",
+      "description1": "Acceda a sus informes de fin de jornada, de caja, de ventas, de cuentas de clientes e inventarios desde los smartphones. Compare sus ventas periódicas con análisis visuales.",
+      "description2": "AyaPos Boss le permite acceder en tiempo real a todas sus ventas realizadas en su sistema POS móvil y transferidas a la plataforma en la nube. Puede consultar instantáneamente numerosos informes como fin de jornada, caja, ventas, inventarios y cuentas de clientes.",
+      "description3": "Gracias a la plataforma en la nube móvil AyaPos, accede en segundos a los gráficos visuales de sus ventas diarias, semanales, mensuales y anuales. Puede analizar la situación actual de su empresa comparando sus ventas periódicas y desarrollar su actividad tomando las decisiones correctas."
+    },
+    "settings": {
+      "badge": "PARÁMETROS",
+      "title": "Realice cambios en su aplicación con AyaPos Boss!",
+      "account": {
+        "title": "Parámetros de cuenta y parámetros generales",
+        "description": "En la sección de parámetros de cuenta de la página de configuración de AyaPos Boss, puede establecer su nombre de usuario y contraseña. Desde los parámetros generales, puede ajustar la hora mundial y organizar a qué hora se deben tomar los informes de fin de jornada."
+      },
+      "pos": {
+        "title": "Parámetros de POS y de idioma",
+        "description": "Con los parámetros de POS, puede activar o desactivar el servicio de pedido y pago en línea del dispositivo POS utilizado en su empresa. Con los parámetros de idioma, puede usar su aplicación de propietario AyaPos en diferentes idiomas."
+      }
+    },
+    "featuresGrid": {
+      "title": "Características",
+      "subtitle": "Todo lo que necesita en su bolsillo"
+    },
+    "features": {
+      "mobile": {
+        "title": "Sistema de Gestión Móvil",
+        "description": "AyaPos Boss es una aplicación de gestión móvil que le permite gestionar su empresa desde teléfonos iPhone y Android. Descárguelo inmediatamente desde App Store y Google Play."
+      },
+      "cloud": {
+        "title": "Infraestructura en la Nube",
+        "description": "Gracias a la plataforma en la nube AyaPos Boss, gestione sus productos, ventas, inventarios y cuentas de clientes desde su bolsillo, acceda instantáneamente a los informes consolidados de sus sucursales."
+      },
+      "analytics": {
+        "title": "Informes y Análisis Avanzados",
+        "description": "Examine sus informes de fin de jornada, de ventas, de inventarios y de cuentas de clientes en tiempo real. Mejore la situación de su empresa comparando sus ventas con análisis visuales."
+      },
+      "accounts": {
+        "title": "Gestione las Cuentas de Clientes",
+        "description": "Cree sus cuentas de clientes, siga sus deudas y obligaciones. Gestione a sus clientes revisando los movimientos de caja realizados durante el día."
+      }
+    },
+    "download": {
+      "title": "Descargue la aplicación Boss móvil para probarla de inmediato!",
+      "subtitle": "Disponible en iOS y Android"
+    },
+    "cta": {
+      "title": "¿Listo para gestionar desde su móvil?",
+      "subtitle": "Descargue AyaPos Boss y gestione su empresa desde donde quiera",
+      "button": "Solicitar una demostración"
+    }
+  },
+  "stockManagement": {
+    "hero": {
+      "badge": "SISTEMA DE GESTIÓN DE INVENTARIOS",
+      "title": "Sistema de Gestión de Inventarios",
+      "subtitle": "Siga los inventarios, produzca de manera más eficiente. Gestione los inventarios de productos y materias primas desde un único centro.",
+      "cta": "Solicitar un presupuesto"
+    },
+    "benefitsSection": {
+      "badge": "VENTAJAS",
+      "title": "Aumente la eficiencia, reduzca pérdidas y desperdicios",
+      "subtitle": "Con el sistema de gestión de inventarios AyaPos"
+    },
+    "benefits": {
+      "efficiency": {
+        "title": "Producción más eficiente",
+        "description": "Con el sistema de gestión de inventarios, puede examinar el uso de materias primas y productos y mejorar su flujo de producción para una producción más eficiente."
+      },
+      "waste": {
+        "title": "Menos pérdidas y desperdicios",
+        "description": "Gracias a un flujo de producción mejor planificado, puede minimizar las pérdidas y desperdicios que ocurren durante la producción."
+      }
+    },
+    "recipeSection": {
+      "badge": "RECETAS",
+      "title": "Planifique sus recetas y su flujo de producción",
+      "subtitle": "Prepare los inventarios con recetas de su restaurante, café o bar"
+    },
+    "types": {
+      "simple": {
+        "title": "Inventario simple según las necesidades",
+        "description": "Para pequeñas empresas y según las necesidades, puede ingresar fácilmente sus productos por unidad en el sistema con una estructura de inventario simple y ver su uso también por unidad."
+      },
+      "recipe": {
+        "title": "Inventario avanzado con recetas",
+        "description": "Con la gestión de inventarios AyaPos, también puede gestionar los inventarios de su restaurante, café o bar con recetas. De esta manera, puede realizar análisis detallados de los gastos."
+      }
+    },
+    "centralized": {
+      "badge": "GESTIÓN CENTRALIZADA",
+      "title": "Acceda a todo desde un solo lugar",
+      "description1": "Con el sistema de gestión de inventarios AyaPos, tenga una o cien sucursales. Puede gestionar todo desde un solo lugar y evitar resultados inesperados con análisis más amplios.",
+      "stat1": "Control centralizado",
+      "stat2": "Acceso permanente"
+    },
+    "featuresSection": {
+      "title": "Acceda a todo desde un solo lugar",
+      "subtitle": "Sistema completo de gestión de inventarios"
+    },
+    "management": {
+      "movements": {
+        "title": "Siga sus movimientos de inventario",
+        "description": "Cree sus cuentas de clientes, siga sus cuentas por cobrar y por pagar relacionadas con estas cuentas. Examine los movimientos de caja realizados durante el día."
+      },
+      "counting": {
+        "title": "Controle sus conteos de inventario",
+        "description": "Siga sus inventarios de productos y materias primas, observe sus movimientos de inventario, verifique sus inventarios con conteos periódicos."
+      }
+    },
+    "alert": {
+      "title": "Sistema de alerta de inventario",
+      "description": "Con el sistema de gestión de inventarios AyaPos, puede seguir los productos y materias primas en inventario y prever de antemano los inventarios que están a punto de agotarse gracias al sistema de alerta.",
+      "cta": "Saber más"
+    },
+    "cta": {
+      "title": "¿Listo para optimizar su gestión de inventarios?",
+      "subtitle": "Contáctenos para descubrir cómo nuestro sistema puede mejorar su rentabilidad",
+      "button": "Solicitar una demostración"
+    }
+  },
+  "centralizedManagement": {
+    "hero": {
+      "badge": "SISTEMA DE GESTIÓN CENTRALIZADA",
+      "title": "Gestión Centralizada de Sucursales",
+      "subtitle": "Control, gestión y seguimiento de extremo a extremo. Siga fácilmente todas sus empresas desde un único centro.",
+      "cta": "Solicitar un presupuesto"
+    },
+    "quickSection": {
+      "title": "Acceso rápido desde un solo lugar",
+      "subtitle": "Todas sus sucursales bajo control"
+    },
+    "quick": {
+      "menus": {
+        "title": "Gestione sus menús",
+        "description": "Gestione todos los menús de las sucursales desde un solo lugar. Actualice los precios cuando lo desee y aplíquelos a todas las sucursales."
+      },
+      "movements": {
+        "title": "Controle los movimientos",
+        "description": "Examine los movimientos diarios, mensuales o durante el período elegido de sus sucursales. Analice los informes."
+      },
+      "branches": {
+        "title": "Siga sus sucursales",
+        "description": "Ya sea que tenga dos o cien sucursales. Siga todas sus sucursales desde un único centro. Desarrolle su actividad."
+      }
+    },
+    "controlSection": {
+      "badge": "CONTROL TOTAL",
+      "title": "Supervise, intervenga",
+      "subtitle": "Donde quiera que esté, siga todas sus sucursales hasta el más mínimo detalle"
+    },
+    "control": {
+      "supervise": {
+        "title": "Supervise, intervenga",
+        "description": "Donde quiera que esté, siga todas sus sucursales hasta el más mínimo detalle. Supervise los movimientos de caja. Examine los informes, no deje nada al azar."
+      },
+      "update": {
+        "title": "Actualice los precios con un clic",
+        "description": "Organice rápidamente los precios y detalles de los productos de sus sucursales. Aplique los cambios que realice a todas sus sucursales con un clic."
+      },
+      "accounts": {
+        "title": "Examine las cuentas y las cajas",
+        "description": "Examine sus movimientos de caja, las cuentas de clientes registradas en su empresa. Siga todas las transacciones desde una sola pantalla."
+      }
+    },
+    "allBranches": {
+      "badge": "TODAS SUS SUCURSALES",
+      "title": "Todas sus sucursales bajo control",
+      "subtitle": "Gestión completa desde un solo panel"
+    },
+    "operational": {
+      "control": {
+        "title": "Control de todas las operaciones",
+        "description": "Gestione todas las operaciones de sus sucursales desde una sola pantalla. Organice sus menús, modifique los planes de disposición, supervise los inventarios, realice seguimiento del personal, consulte las facturas y las cuentas de clientes."
+      },
+      "remote": {
+        "title": "Controle desde cualquier lugar",
+        "description": "Visualice y organice fácilmente todos los detalles de sus sucursales con una computadora o un teléfono con conexión a Internet. Todos los cambios que realice se aplican automáticamente a sus sucursales."
+      },
+      "evaluate": {
+        "title": "Evalúe sus sucursales",
+        "description": "Examine sus informes cuando lo desee. Analice los datos de sus sucursales y evalúe su rendimiento."
+      }
+    },
+    "reports": {
+      "badge": "INFORMES Y ANÁLISIS",
+      "title": "Informes y análisis",
+      "subtitle": "Examine los informes de todas sus sucursales desde un único centro",
+      "instant": {
+        "title": "Informes instantáneos y periódicos",
+        "description": "Con el sistema de gestión centralizada AyaPos, puede ver los informes para un rango de fechas específico y los informes de estado instantáneo. También puede realizar análisis fácilmente con informes visualizados."
+      },
+      "central": {
+        "title": "Sistema de informes centralizados",
+        "description": "Puede acceder a los informes de todas las sucursales desde un único centro y comparar sus sucursales. Así, puede obtener análisis de rendimiento de las sucursales."
+      }
+    },
+    "benefits": {
+      "stat1": "Más rápido",
+      "stat2": "Acceso desde cualquier lugar",
+      "stat3": "Visibilidad total"
+    },
+    "cta": {
+      "title": "¿Listo para centralizar su gestión?",
+      "subtitle": "Descubra cómo gestionar todas sus sucursales desde un solo lugar",
+      "button": "Solicitar una demostración"
+    }
+  },
+  "kioskPricing": {
+    "hero": {
+      "title": "Tarif Quioscos de Auto-Pedido",
+      "subtitle": "Elija el quiosco perfecto para su negocio. Instalación, configuración y capacitación incluidas.",
+      "badge": "Entrega e instalación gratuitas"
+    },
+    "recommended": "Recomendado",
+    "oneTime": "Pago único",
+    "orderNow": "Ordenar ahora",
+    "models": {
+      "small": {
+        "name": "Quiosco Compacto",
+        "size": "Pequeño tamaño - Ideal para espacios reducidos",
+        "screen": "Pantalla táctil de 15.6\"",
+        "features": [
+          "Pantalla táctil de alta resolución de 15.6\"",
+          "Procesador quad-core de alto rendimiento",
+          "Impresora de tickets térmica integrada",
+          "Lector de tarjetas NFC",
+          "Soporte de pared o de pie",
+          "Diseño compacto y elegante",
+          "Interfaz AyaPos preinstalada",
+          "Garantía de 2 años"
+        ]
+      },
+      "medium": {
+        "name": "Quiosco Estándar",
+        "size": "Tamaño medio - El más popular",
+        "screen": "Pantalla táctil de 21.5\"",
+        "features": [
+          "Pantalla táctil Full HD de 21.5\"",
+          "Procesador de alto rendimiento",
+          "Impresora de tickets de alta velocidad",
+          "Lector de tarjetas sin contacto + QR",
+          "Soporte ajustable en altura",
+          "Altavoces estéreo integrados",
+          "Iluminación LED ambiental",
+          "Interfaz AyaPos premium",
+          "Personalización de colores",
+          "Garantía de 3 años + soporte prioritario"
+        ]
+      },
+      "large": {
+        "name": "Quiosco Premium",
+        "size": "Gran tamaño - Máximo impacto",
+        "screen": "Pantalla táctil de 32\"",
+        "features": [
+          "Pantalla táctil 4K Ultra HD de 32\"",
+          "Procesador de última generación",
+          "Doble impresora de tickets",
+          "Terminal de pago integrado multi-tarjetas",
+          "Estructura premium reforzada",
+          "Sistema de audio de alta fidelidad",
+          "Cámara HD para análisis",
+          "Iluminación LED RGB personalizable",
+          "Escáner de códigos de barras",
+          "Interfaz AyaPos para empresas",
+          "Personalización completa del diseño",
+          "Garantía de 5 años + soporte dedicado 24/7"
+        ]
+      }
+    },
+    "included": {
+      "title": "Incluido con todos los quioscos",
+      "subtitle": "Servicios y garantías para una instalación sin preocupaciones"
+    },
+    "commonFeatures": {
+      "warranty": {
+        "title": "Garantía extendida",
+        "description": "De 2 a 5 años según el modelo con intervención en el sitio"
+      },
+      "support": {
+        "title": "Soporte técnico",
+        "description": "Asistencia telefónica y en línea en español"
+      },
+      "installation": {
+        "title": "Instalación incluida",
+        "description": "Entrega, instalación y configuración por nuestros técnicos"
+      },
+      "software": {
+        "title": "Software AyaPos",
+        "description": "Licencia de software incluida con actualizaciones gratuitas"
+      }
+    },
+    "comparison": {
+      "title": "Tabla comparativa",
+      "subtitle": "Compare las características técnicas de nuestros modelos",
+      "feature": "Característica",
+      "screenSize": "Tamaño de pantalla",
+      "touchscreen": "Pantalla táctil",
+      "printer": "Impresora de tickets",
+      "cardReader": "Lector de tarjetas",
+      "speakers": "Altavoces",
+      "customization": "Personalización",
+      "basic": "Básico",
+      "advanced": "Avanzado",
+      "complete": "Completo"
+    },
+    "cta": {
+      "title": "¿Listo para equipar su restaurante?",
+      "subtitle": "Nuestros expertos están aquí para asesorarlo sobre el mejor modelo para su actividad",
+      "button": "Solicitar un presupuesto personalizado"
+    }
+  },
+  "orderSystemPricing": {
+    "hero": {
+      "badge": "EXPANSIÓN DEL SISTEMA DE PEDIDOS",
+      "title": "Tarifas del Sistema de Pedidos en Línea",
+      "subtitle": "Añada el módulo de pedidos en línea a su sistema POS existente. Aumente sus ventas en un 40% en promedio.",
+      "trial": "14 días de prueba gratuita incluidos"
+    },
+    "perMonth": "por mes",
+    "recommended": "Recomendado",
+    "selectPlan": "Seleccionar este plan",
+    "plansSection": {
+      "title": "Elija su plan",
+      "subtitle": "Extensión que se integra perfectamente con su sistema POS AyaPos"
+    },
+    "plans": {
+      "basic": {
+        "name": "Plan Esencial",
+        "description": "Para pequeños restaurantes y cafés",
+        "features": [
+          "Hasta 200 pedidos/mes",
+          "Sitio web de pedidos adaptable",
+          "Menú digital personalizable",
+          "Notificaciones por email",
+          "Pago en línea seguro",
+          "Integración automática con POS",
+          "Soporte por email"
+        ]
+      },
+      "standard": {
+        "name": "Plan Business",
+        "description": "Ideal para restaurantes medianos",
+        "features": [
+          "Hasta 1000 pedidos/mes",
+          "Aplicación móvil dedicada",
+          "Menú con fotos HD ilimitadas",
+          "Notificaciones por SMS + Email",
+          "Programa de fidelidad integrado",
+          "Código promocional y descuentos",
+          "Estadísticas avanzadas",
+          "Soporte prioritario",
+          "0% de comisión sobre ventas"
+        ]
+      },
+      "premium": {
+        "name": "Plan Enterprise",
+        "description": "Para cadenas y franquicias",
+        "features": [
+          "Pedidos ilimitados",
+          "Aplicaciones para iOS y Android",
+          "Multi-restaurantes / sucursales",
+          "API personalizada",
+          "Chatbot IA integrado",
+          "Automatización de marketing",
+          "Pruebas A/B de menú",
+          "Analítica predictiva",
+          "Gerente de cuenta dedicado",
+          "SLA 99.9% garantizado",
+          "Capacitación del equipo incluida"
+        ]
+      }
+    },
+    "benefitsSection": {
+      "title": "¿Por qué añadir el sistema de pedidos?",
+      "subtitle": "Ventajas medibles para su negocio"
+    },
+    "benefits": {
+      "sales": {
+        "title": "Aumente sus ventas",
+        "description": "+40% de ingresos en promedio gracias a los pedidos en línea 24/7"
+      },
+      "customers": {
+        "title": "Fidelice a sus clientes",
+        "description": "Programa de fidelidad e historial de pedidos automático"
+      },
+      "automation": {
+        "title": "Automatización completa",
+        "description": "Los pedidos llegan directamente a su sistema POS"
+      },
+      "integration": {
+        "title": "Integración perfecta",
+        "description": "Se integra de forma nativa con su sistema POS AyaPos existente"
+      }
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "q1": {
+        "question": "¿Cómo funciona la integración con mi POS?",
+        "answer": "El sistema de pedidos se integra automáticamente con su POS AyaPos. Los pedidos en línea aparecen instantáneamente en su pantalla de cocina, como los pedidos en el lugar."
+      },
+      "q2": {
+        "question": "¿Puedo cambiar de plan más tarde?",
+        "answer": "Sí, puede actualizar o bajar su plan en cualquier momento. Los cambios se aplican de inmediato."
+      },
+      "q3": {
+        "question": "¿Hay costos de instalación?",
+        "answer": "No, la instalación y configuración están incluidas en todos los planes. Nuestro equipo lo acompaña en la implementación."
+      }
+    },
+    "cta": {
+      "title": "¿Listo para impulsar sus ventas en línea?",
+      "subtitle": "Comience su prueba gratuita de 14 días, sin tarjeta de crédito",
+      "button": "Comenzar la prueba gratuita"
+    }
+  },
+  "deliveryServicePricing": {
+    "hero": {
+      "badge": "EXPANSIÓN DEL SERVICIO DE ENTREGA",
+      "title": "Tarifas del Servicio de Entrega",
+      "subtitle": "Añada el módulo de gestión de entregas a su sistema POS. Gestione a sus repartidores y optimice sus rutas.",
+      "trial": "Primer mes gratuito"
+    },
+    "perMonth": "por mes",
+    "recommended": "Recomendado",
+    "selectPlan": "Seleccionar este plan",
+    "plansSection": {
+      "title": "Elija su plan",
+      "subtitle": "Extensión de gestión de entregas para su sistema POS AyaPos"
+    },
+    "plans": {
+      "starter": {
+        "name": "Plan Starter",
+        "description": "Para iniciar sus entregas",
+        "features": [
+          "Hasta 200 entregas/mes",
+          "Máximo de 2 repartidores",
+          "Seguimiento GPS en tiempo real",
+          "Notificaciones a clientes por SMS",
+          "Cálculo automático de distancias",
+          "Soporte por email"
+        ]
+      },
+      "business": {
+        "name": "Plan Business",
+        "description": "Para un servicio de entrega activo",
+        "features": [
+          "Hasta 1000 entregas/mes",
+          "Máximo de 10 repartidores",
+          "Optimización de rutas con IA",
+          "Aplicación dedicada para repartidores",
+          "Sistema de calificación de clientes",
+          "Informes de rendimiento",
+          "Pago para repartidores integrado",
+          "Soporte por teléfono + chat"
+        ]
+      },
+      "enterprise": {
+        "name": "Plan Enterprise",
+        "description": "Para flotas grandes",
+        "features": [
+          "Entregas ilimitadas",
+          "Repartidores ilimitados",
+          "Despacho inteligente",
+          "Zonas de entrega múltiples",
+          "Integración con Uber Eats/Deliveroo",
+          "Previsiones de demanda con IA",
+          "API completa",
+          "Tablero para gerentes",
+          "Capacitación para el equipo",
+          "Soporte dedicado 24/7"
+        ]
+      }
+    },
+    "benefitsSection": {
+      "title": "¿Por qué añadir el servicio de entrega?",
+      "subtitle": "Herramientas profesionales para gestionar sus entregas"
+    },
+    "benefits": {
+      "speed": {
+        "title": "Entregas más rápidas",
+        "description": "Optimización automática de rutas para reducir los tiempos"
+      },
+      "satisfaction": {
+        "title": "Clientes satisfechos",
+        "description": "Seguimiento en tiempo real y notificaciones automáticas"
+      },
+      "revenue": {
+        "title": "Ingresos optimizados",
+        "description": "Reduzca sus costos de entrega en un 30% en promedio"
+      },
+      "reliability": {
+        "title": "Máxima fiabilidad",
+        "description": "Menos errores, más control sobre sus entregas"
+      }
+    },
+    "comparison": {
+      "title": "Tabla comparativa de planes",
+      "feature": "Característica",
+      "orders": "Entregas incluidas",
+      "tracking": "Seguimiento GPS",
+      "couriers": "Número de repartidores",
+      "support": "Soporte al cliente"
+    },
+    "cta": {
+      "title": "¿Listo para optimizar sus entregas?",
+      "subtitle": "Primer mes gratuito para probar el servicio sin compromiso",
+      "button": "Comenzar ahora"
+    }
+  },
+  "waiterTerminalPricing": {
+    "hero": {
+      "badge": "EXPANSIÓN TERMINAL DE CAMARERO",
+      "title": "Tarifas Terminal de Camarero",
+      "subtitle": "Equípese con tabletas para sus camareros para un servicio de pedidos móviles ultra-rápido. Aumente la eficiencia de su servicio.",
+      "trial": "Prueba gratuita de 30 días"
+    },
+    "perMonth": "por mes",
+    "oneTime": "Pago único",
+    "recommended": "Recomendado",
+    "selectPlan": "Seleccionar este plan",
+    "addToCart": "Añadir al carrito",
+    "plansSection": {
+      "title": "Planes de software mensuales",
+      "subtitle": "Extensión Terminal de Camarero para su sistema POS AyaPos"
+    },
+    "plans": {
+      "starter": {
+        "name": "Plan Starter",
+        "description": "Perfecto para pequeños restaurantes",
+        "features": [
+          "Aplicación móvil para camareros",
+          "Toma de pedidos en la mesa",
+          "Sincronización en tiempo real",
+          "Envío directo a cocina",
+          "Gestión básica de mesas",
+          "Pago en la mesa",
+          "Soporte por email"
+        ]
+      },
+      "professional": {
+        "name": "Plan Professional",
+        "description": "Para restaurantes medianos/grandes",
+        "features": [
+          "Todas las funcionalidades del Starter",
+          "Plano de sala interactivo",
+          "Gestión de reservas",
+          "Seguimiento del tiempo de espera",
+          "Notas especiales para cocina",
+          "Transferencia de mesas",
+          "Gestión de cuentas compartidas",
+          "Informes de rendimiento",
+          "Soporte prioritario por chat"
+        ]
+      },
+      "enterprise": {
+        "name": "Plan Enterprise",
+        "description": "Para cadenas y grandes grupos",
+        "features": [
+          "Todas las funciones del Pro",
+          "Multi-restaurantes/sucursales",
+          "Gestión de equipos de camareros",
+          "Sistema de fianza para camareros",
+          "Analíticas avanzadas por camarero",
+          "Sugerencias de ventas con IA",
+          "Integración de calendario",
+          "Modo offline avanzado",
+          "Capacitación completa para el equipo",
+          "API personalizada",
+          "Soporte dedicado 24/7"
+        ]
+      }
+    },
+    "hardwareSection": {
+      "title": "Hardware opcional",
+      "subtitle": "Tabletas y accesorios profesionales disponibles para la compra"
+    },
+    "hardware": {
+      "tablet": {
+        "name": "Tableta Profesional de 10\"",
+        "description": "Tableta Android resistente para uso intensivo",
+        "features": [
+          "Pantalla de 10\" antirreflectante y resistente",
+          "Batería de larga duración (12 horas)",
+          "Funda antichoque incluida",
+          "Soporte de cinturón ergonómico"
+        ]
+      },
+      "printer": {
+        "name": "Impresora Portátil",
+        "description": "Impresora móvil para cuentas en la mesa",
+        "features": [
+          "Impresión de tickets inalámbrica",
+          "Batería recargable",
+          "Compatible con iOS y Android"
+        ]
+      }
+    },
+    "benefitsSection": {
+      "title": "¿Por qué equipar a sus camareros?",
+      "subtitle": "Beneficios concretos para su servicio"
+    },
+    "benefits": {
+      "efficiency": {
+        "title": "Servicio más rápido",
+        "description": "Reduzca en un 40% el tiempo entre el pedido y el envío a cocina"
+      },
+      "speed": {
+        "title": "Rotación acelerada",
+        "description": "Sirva más cubiertos durante las horas punta"
+      },
+      "errors": {
+        "title": "Cero errores",
+        "description": "Elimine los errores de transcripción y los olvidos"
+      },
+      "management": {
+        "title": "Gestión facilitada",
+        "description": "Siga el rendimiento de cada camarero en tiempo real"
+      }
+    },
+    "comparison": {
+      "title": "Tabla comparativa de planes",
+      "feature": "Característica",
+      "tablets": "Tabletas incluidas",
+      "tables": "Número de mesas",
+      "kitchen": "Pantalla de cocina",
+      "analytics": "Analíticas",
+      "support": "Soporte al cliente",
+      "basic": "Básico",
+      "advanced": "Avanzado",
+      "complete": "Completo"
+    },
+    "cta": {
+      "title": "¿Listo para modernizar su servicio?",
+      "subtitle": "Pruebe gratuitamente durante 30 días, sin compromiso",
+      "button": "Iniciar la prueba gratuita"
+    }
+  },
+  "hardwareDevices": {
+    "hero": {
+      "badge": "CATÁLOGO DE MATERIAL",
+      "title": "Material y Dispositivos POS",
+      "subtitle": "Todo el equipo y accesorios que necesita para su negocio. Material profesional de calidad superior."
+    },
+    "categories": {
+      "all": "Todos",
+      "pos": "Terminales POS",
+      "kiosk": "Quioscos",
+      "printers": "Impresoras",
+      "accessories": "Accesorios"
+    },
+    "devices": {
+      "sunmiD3Pro": "Pantalla táctil de 15.6 pulgadas, Android 11, procesador de alto rendimiento",
+      "sunmiD3Mini": "Pantalla táctil de 10.1 pulgadas, compacto y potente",
+      "iMinSwan": "Terminal POS Android premium con pantalla táctil capacitiva",
+      "iMinD3": "Solución POS completa con impresora integrada",
+      "iMinD2": "Terminal compacto ideal para espacios reducidos",
+      "iMinD1": "Terminal POS económico con todas las funcionalidades",
+      "wintecAnypos": "Tótem de autoservicio vertical de 15.6 pulgadas",
+      "wintecSelfpos10": "Quiosco vertical para pedidos rápidos",
+      "wintecSelfpos70": "Gran quiosco de 32 pulgadas para un impacto visual máximo",
+      "paxSk800": "Quiosco profesional de 23.8 pulgadas",
+      "thermalPrinter": "Impresora Térmica POS",
+      "thermalPrinterDesc": "Impresión rápida y silenciosa, compatible con todos los sistemas",
+      "labelPrinter": "Impresora de Etiquetas de Código de Barras",
+      "labelPrinterDesc": "Compacta y fácil de usar para etiquetar productos",
+      "scaleLabel": "Báscula con Impresora de Etiquetas",
+      "scaleLabelDesc": "Medición precisa y fiable con impresión de código de barras",
+      "barcodeWired": "Lector de Código de Barras por Cable",
+      "barcodeWiredDesc": "Lector profesional de mesa para caja",
+      "barcodeWireless": "Lector de Código de Barras Inalámbrico",
+      "barcodeWirelessDesc": "Autonomía de batería de 30 horas, alcance de 100m",
+      "cashDrawer": "Cajón de Dinero Metálico",
+      "cashDrawerDesc": "Construcción robusta y duradera en metal reforzado",
+      "cardReader": "Lector de Cartas RFID",
+      "cardReaderDesc": "Plug & Play, compatible con tarjetas sin contacto",
+      "pavoN86": "Terminal de pago móvil HD con NFC",
+      "waiterHandheld": "Terminal de Camarero Portátil",
+      "waiterHandheldDesc": "Pantalla HD IPS de 5 pulgadas, ideal para pedidos móviles",
+      "paxA920Pro": "Terminal móvil profesional de 5.5 pulgadas"
+    },
+    "requestQuote": "Solicitar un presupuesto",
+    "features": {
+      "title": "¿Por qué elegir nuestro material?",
+      "subtitle": "Equipos profesionales con servicio completo",
+      "quality": {
+        "title": "Calidad Premium",
+        "description": "Material profesional de marcas reconocidas mundialmente"
+      },
+      "warranty": {
+        "title": "Garantía Extendida",
+        "description": "Garantía del fabricante de 2 a 5 años según los modelos"
+      },
+      "support": {
+        "title": "Soporte Técnico",
+        "description": "Asistencia telefónica y en sitio en caso de necesidad"
+      },
+      "delivery": {
+        "title": "Entrega e Instalación",
+        "description": "Entrega rápida e instalación por nuestros técnicos"
+      }
+    },
+    "cta": {
+      "title": "¿Necesita asesoramiento para su equipo?",
+      "subtitle": "Nuestros expertos le ayudan a elegir el material adecuado para sus necesidades",
+      "button": "Contacte a nuestros expertos"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "Acerca de AyaPos",
+      "subtitle": "Somos una empresa innovadora dedicada a la transformación digital de la restauración. Nuestra misión: simplificar la gestión de su establecimiento con soluciones POS modernas e intuitivas."
+    },
+    "stats": {
+      "clients": "Clientes Satisfechos",
+      "years": "Años de Experiencia",
+      "team": "Expertos a su Servicio",
+      "satisfaction": "Tasa de Satisfacción"
+    },
+    "story": {
+      "title": "Nuestra Historia",
+      "paragraph1": "Fundada en 2010, AyaPos nació de la voluntad de modernizar el sector de la restauración. Comenzamos con una visión simple: crear herramientas tecnológicas accesibles para todos los restauradores, independientemente del tamaño de su establecimiento.",
+      "paragraph2": "A lo largo de los años, hemos desarrollado un conjunto completo de soluciones POS que combinan innovación, facilidad de uso y fiabilidad. Nuestros sistemas equipan hoy en día más de 5000 restaurantes, cafés, bares y establecimientos en toda Francia y Europa.",
+      "paragraph3": "Nuestro equipo apasionado trabaja cada día para mejorar nuestros productos y acompañar a nuestros clientes en su éxito. Creemos que la tecnología debe estar al servicio de las personas, y no al revés."
+    },
+    "valuesSection": {
+      "title": "Nuestros Valores",
+      "subtitle": "Lo que guía nuestra acción a diario"
+    },
+    "values": {
+      "innovation": {
+        "title": "Innovación",
+        "description": "Invertimos continuamente en I+D para ofrecerle las tecnologías más avanzadas"
+      },
+      "customer": {
+        "title": "Atención al Cliente",
+        "description": "Sus necesidades están en el corazón de nuestro desarrollo. Escuchamos y actuamos"
+      },
+      "quality": {
+        "title": "Calidad",
+        "description": "Material premium, software robusto y soporte técnico de excelencia"
+      },
+      "efficiency": {
+        "title": "Eficiencia",
+        "description": "Soluciones pensadas para ahorrar tiempo y aumentar su rentabilidad"
+      }
+    },
+    "timeline": {
+      "title": "Nuestro Recorrido",
+      "subtitle": "Los grandes hitos de nuestro desarrollo",
+      "2010": {
+        "title": "Creación de AyaPos",
+        "description": "Lanzamiento de nuestro primer sistema POS para restaurantes con 50 clientes en el primer año"
+      },
+      "2015": {
+        "title": "Expansión Nacional",
+        "description": "Apertura de 5 oficinas regionales y lanzamiento de la aplicación móvil para camareros"
+      },
+      "2020": {
+        "title": "Innovación en la Nube",
+        "description": "Migración completa a la nube y lanzamiento de los quioscos de autoservicio de nueva generación"
+      },
+      "2024": {
+        "title": "Inteligencia Artificial",
+        "description": "Integración de IA para pronósticos de ventas y gestión optimizada de inventarios"
+      }
+    },
+    "mission": {
+      "title": "Nuestra Misión",
+      "description": "Acompañar a los restauradores en su transformación digital proporcionándoles herramientas simples, potentes y accesibles. Queremos que cada establecimiento, desde un pequeño café hasta un gran restaurante, pueda beneficiarse de las mismas tecnologías que las grandes cadenas.",
+      "badge1": "Innovación Continua",
+      "badge2": "Soporte Dedicado",
+      "badge3": "Comunidad Activa"
+    }
+  },
+  "blog": {
+    "hero": {
+      "title": "Blog AyaPos",
+      "subtitle": "Noticias, consejos y tendencias de la restauración moderna"
+    },
+    "categories": {
+      "all": "Todos los artículos",
+      "news": "Noticias",
+      "tips": "Consejos",
+      "technology": "Tecnología",
+      "success": "Historias de Éxito"
+    },
+    "readMore": "Leer más",
+    "articles": {
+      "article1": {
+        "title": "AyaPos lanza su nueva gama de quioscos de autoservicio",
+        "excerpt": "Descubra nuestros nuevos quioscos con pantalla de 32 pulgadas y una interfaz ultra-intuitiva. Una revolución para la experiencia del cliente en la restauración rápida."
+      },
+      "article2": {
+        "title": "10 Consejos para optimizar su servicio en épocas de alta demanda",
+        "excerpt": "¿Cómo gestionar la afluencia en horas pico? Nuestros expertos comparten sus mejores prácticas para mantener un servicio de calidad incluso cuando está lleno."
+      },
+      "article3": {
+        "title": "La Inteligencia Artificial al servicio de la restauración",
+        "excerpt": "Cómo la IA puede ayudarle a prever sus ventas, optimizar sus inventarios y personalizar la experiencia del cliente. Descubra las nuevas funcionalidades de AyaPos."
+      },
+      "article4": {
+        "title": "Historia de Éxito: El Bistró Moderno triplica su facturación",
+        "excerpt": "Encuentro con Jean Dupont, quien transformó su restaurante tradicional en un establecimiento moderno gracias a las soluciones de AyaPos. Testimonio inspirador."
+      },
+      "article5": {
+        "title": "Reducir el desperdicio de alimentos mediante la tecnología",
+        "excerpt": "Nuestro sistema de gestión de inventarios inteligente le ayuda a reducir sus pérdidas en un 40%. Descubra cómo optimizar sus compras y limitar el desperdicio."
+      },
+      "article6": {
+        "title": "Código QR y pedido en línea: las nuevas expectativas de los clientes",
+        "excerpt": "Los hábitos de consumo están evolucionando. El 73% de los clientes prefieren ordenar a través de un código QR. ¿Cómo adaptarse a estas nuevas tendencias?"
+      }
+    },
+    "newsletter": {
+      "title": "Manténgase Informado",
+      "subtitle": "Reciba nuestros últimos artículos y consejos directamente en su correo electrónico",
+      "placeholder": "Su dirección de email",
+      "button": "Suscribirse"
+    }
+  }
+}

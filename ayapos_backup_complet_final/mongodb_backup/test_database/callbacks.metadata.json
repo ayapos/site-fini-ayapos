@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"20e69ddd46a0433680c3fc36adbaf794","collectionName":"callbacks","type":"collection"}

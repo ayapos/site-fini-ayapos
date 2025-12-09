@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"18a78b773080417aaa1326d9547f5f30","collectionName":"testimonials","type":"collection"}

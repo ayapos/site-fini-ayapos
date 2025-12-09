@@ -1,0 +1,1284 @@
+{
+  "nav": {
+    "home": "Shtëpia",
+    "pos": "Sistemet POS",
+    "digital": "Zgjidhjet Digjitale",
+    "ayapay": "AyaPay",
+    "pricing": "Çmimet",
+    "about": "Rreth",
+    "contact": "Kontakto",
+    "demo": "Kërko një demo",
+    "it_services": "Zhvillim IT",
+    "pos_dropdown": {
+      "restaurant_cafe": "Restorant & Kafe",
+      "management_tools": "Mjete Menaxhimi",
+      "restaurant_pos": "Sistem POS Restoranti",
+      "self_order_kiosk": "Kiosk Vetë-Porosie",
+      "order_system": "Sistem Porosish",
+      "waiter_terminal": "Terminal Kamerier",
+      "mobile_order_app": "Aplikacion Mobil Porosish",
+      "robot_waiter": "Kamerier Robot",
+      "delivery_management": "Menaxhim Dorëzimi",
+      "web_portal": "Portal Web",
+      "mobile_reports": "Raporte Mobile",
+      "stock_management": "Menaxhim Stoku",
+      "centralized_management": "Menaxhim i Centralizuar",
+      "hardware_devices": "Pajisje Hardware"
+    }
+  },
+  "hero": {
+    "title": "Zgjidhjet POS dhe Pagesa të Reja",
+    "subtitle": "Restorante, kafe, hotele, tregje dhe rrjete biznesi - Sistemet POS inovative me terminalet e pagesave të integruara",
+    "cta": "Zbuloni zgjidhjet tona",
+    "cta_secondary": "Shihni çmimet"
+  },
+  "features": {
+    "title": "Gjithçka që ju nevojitet për të pasur sukses",
+    "pos_title": "Sistemi i Plotë POS",
+    "pos_desc": "Menaxhoni shitjet, stoket dhe raportet në kohë reale nga kudo",
+    "payment_title": "Terminalet e Pagesave",
+    "payment_desc": "Zgjidhje të sigurta dhe të shpejta për çdo lloj transaksioni",
+    "digital_title": "Menutë Digjitale",
+    "digital_desc": "QR kode, tableta dhe kioske për një përvojë moderne të klientit",
+    "reports_title": "Raportet & Analitika",
+    "reports_desc": "Ndjekni performancat tuaja me tabela të thjeshta për t'u përdorur"
+  },
+  "pos": {
+    "title": "Sistemet Profesionale POS",
+    "subtitle": "Zgjidhni zgjidhjen POS të përshtatshme për biznesin tuaj",
+    "premium": {
+      "name": "POS Premium",
+      "tagline": "Kontroll total, fuqia maksimale",
+      "desc": "Për zinxhirë restorantesh, qendra tregtare dhe biznese me volum të lartë",
+      "price": "1049€",
+      "period": "në muaj"
+    },
+    "tablet": {
+      "name": "POS Tablet",
+      "tagline": "Kompakt dhe ekonomik",
+      "desc": "Për restorante të vogla, zinxhirë kafeje dhe pastry butikë",
+      "price": "699€",
+      "period": "në muaj"
+    },
+    "web": {
+      "name": "POS Web",
+      "tagline": "Nisje e shpejtë, pajisja juaj",
+      "desc": "Për bizneset e reja, kafe dhe kioske",
+      "price": "525€",
+      "period": "në muaj"
+    },
+    "mobile": {
+      "name": "POS Mobil",
+      "tagline": "Mobil dhe portativ",
+      "desc": "Për shitjet në terren, tregtarët ambulantë dhe ngjarje",
+      "price": "349€",
+      "period": "në muaj"
+    }
+  },
+  "ayapay": {
+    "title": "AyaPay - Terminalet e Pagesave",
+    "subtitle": "Zgjidhje profesionale të pagesave për të gjitha nevojat",
+    "hero_text": "Pranoni të gjitha mënyrat e pagesës me terminalet tona të gjeneratës së re",
+    "terminals_title": "Terminalet tona të Pagesave",
+    "smartpos_a77": {
+      "name": "SmartPOS A77",
+      "tagline": "Kompakt dhe i leht",
+      "desc": "Terminal portativ me ekran prekje dhe lidhje 4G"
+    },
+    "smartpos_a920": {
+      "name": "SmartPOS A920",
+      "tagline": "Smart dhe i shpejtë",
+      "desc": "Terminal inteligjent me printer të integruar dhe ekran të madh"
+    },
+    "deskpos_q80": {
+      "name": "Desk POS Q80",
+      "tagline": "Fiks dhe praktik",
+      "desc": "Terminal me tavolinë me mbështetje dhe stabilitet maksimal"
+    },
+    "softpos": {
+      "name": "Tap to Pay iPhone",
+      "tagline": "Pagesë pa terminal",
+      "desc": "Shndërroni iPhone-in tuaj në terminal pagese"
+    },
+    "features_title": "Funkcionalitetet kryesore",
+    "feature_1": "Pranimi i të gjitha kartave",
+    "feature_2": "Pagesa pa kontakt NFC",
+    "feature_3": "Lidhje WiFi dhe 4G",
+    "feature_4": "Marrëveshje digjitale dhe të printuara",
+    "feature_5": "Siguria PCI-DSS",
+    "feature_6": "Integrim të plotë POS"
+  },
+  "pricing": {
+    "title": "Çmimet e Qarta",
+    "subtitle": "Zgjidhni paketën e përshtatshme për nevojat tuaja",
+    "monthly": "Mënyrë mujore",
+    "yearly": "Vjetore",
+    "save": "Kuroni 20%",
+    "cta": "Nisni",
+    "features": "Funkcionalitetet e përfshira"
+  },
+  "contact": {
+    "title": "Na kontaktoni",
+    "subtitle": "Plotoni formularin dhe ne do t'ju kontaktojmë shpjet",
+    "name": "Emri i kompanisë",
+    "type": "Lloji i kompanisë",
+    "phone": "Telefon",
+    "email": "Email",
+    "city": " qyteti",
+    "message": "Mesazh",
+    "submit": "Merrni një ofertë pa pagesë",
+    "success": "Faleminderit! Ne do t'ju kontaktojmë së shpejti.",
+    "error": "Ka ndodhur një gabim. Ju lutemi provoni përsëri."
+  },
+  "footer": {
+    "tagline": "Zgjidhje POS dhe Pagesash të Gjeneratës së Re",
+    "rights": "Të drejtat e rezervuara",
+    "company": "Kompania",
+    "products": "Produkte",
+    "support": "Mbështetje"
+  },
+  "robotWaiter": {
+    "hero": {
+      "badge": "SOLUTIONS DE SERVICE NOUVELLE GÉNÉRATION",
+      "title": "Système de Serveur Robot",
+      "subtitle": "Système de serveur robot nouvelle génération pour les entreprises innovantes et pionnières",
+      "cta": "Demander un devis"
+    },
+    "benefits": {
+      "mainTitle": "Serveurs robots pour des clients satisfaits",
+      "mainSubtitle": "Les serveurs robots allègent la charge de travail de votre entreprise et permettent au personnel de fournir un service plus efficace",
+      "experience": {
+        "title": "Expérience unique",
+        "description": "Offrez à vos clients un nouveau concept rafraîchissant auquel ils ne sont pas habitués. Impressionnez vos clients avec des fonctionnalités interactives créant une expérience futuriste et unique."
+      },
+      "contactless": {
+        "title": "Livraison de commandes sans contact",
+        "description": "Grâce au système de distribution de plateaux par robot serveur AyaPos, nous accordons désormais plus d'attention aux règles d'hygiène. Laissez les robots serveurs apporter les commandes à la table."
+      },
+      "profitability": {
+        "title": "Augmentez la rentabilité",
+        "description": "Augmentez la rentabilité de votre entreprise grâce aux systèmes de serveurs robots. En livrant les commandes de vos clients rapidement et sans erreur, vous augmentez également le volume d'affaires de votre entreprise."
+      },
+      "efficiency": {
+        "title": "Service efficace",
+        "description": "Prolongez les heures d'ouverture de votre entreprise grâce aux serveurs robots et servez plus de clients tout en réduisant les erreurs de service."
+      }
+    },
+    "navigation": {
+      "badge": "TECHNOLOGIE AUTONOME",
+      "title": "Système de Navigation Autonome",
+      "description1": "Les systèmes de serveurs robots utilisent des systèmes de navigation autonome pour garantir que vos serveurs robots effectuent des livraisons sûres et sans erreur aux tables des clients.",
+      "description2": "Les serveurs robots détectent les obstacles dans votre entreprise grâce à des capteurs et à la technologie radar laser, prévenant ainsi les collisions. Offrez un service plus sûr et sans erreur dans votre entreprise en assurant la sécurité de vos clients.",
+      "cta": "En savoir plus"
+    },
+    "profitability": {
+      "badge": "RENTABILITÉ ACCRUE",
+      "title": "Augmentez la rentabilité",
+      "description1": "Augmentez la rentabilité de votre entreprise grâce aux systèmes de serveurs robots. En livrant les commandes de vos clients rapidement et sans erreur, vous augmentez également le volume d'affaires de votre entreprise.",
+      "description2": "Grâce aux serveurs robots, prolongez les heures d'ouverture de votre entreprise et servez plus de clients.",
+      "stat1": "Réduction des coûts de personnel",
+      "stat2": "Service disponible"
+    },
+    "delivery": {
+      "title": "Système de Livraison Automatique",
+      "subtitle": "Augmentez la satisfaction et la fidélité des clients de votre entreprise",
+      "speed": {
+        "title": "Livraison rapide et efficace",
+        "description": "Livrez les commandes rapidement et efficacement aux clients avec des systèmes de livraison automatiques sur plateaux, augmentant la satisfaction client et le volume d'affaires de votre entreprise."
+      },
+      "accuracy": {
+        "title": "Moins d'erreurs",
+        "description": "Réduisez les erreurs de livraison en livrant les commandes aux bonnes tables et protégez la réputation de votre entreprise tout en offrant un service de meilleure qualité."
+      }
+    },
+    "technicalFeatures": {
+      "title": "Caractéristiques Techniques",
+      "subtitle": "Technologie de pointe pour un service optimal"
+    },
+    "features": {
+      "navigation": {
+        "title": "Système de Navigation",
+        "description": "Les robots serveurs AyaPos sont équipés de lasers et de capteurs pour éviter les obstacles dans l'entreprise."
+      },
+      "capacity": {
+        "title": "Capacité de Transport",
+        "description": "Les dispositifs de livraison de plateaux AyaPos ont une capacité de transport totale de 40 kg, soit 10 kg par niveau."
+      },
+      "battery": {
+        "title": "Autonomie de Batterie Durable",
+        "description": "Les robots serveurs AyaPos fonctionnent de manière continue pendant 12 à 15 heures par jour."
+      },
+      "speedLimit": {
+        "title": "Limite de Vitesse Intelligente",
+        "description": "Les robots serveurs intelligents ajustent leur vitesse en fonction de l'inclinaison du sol grâce à une fonction de limite de vitesse améliorée."
+      }
+    },
+    "gallery": {
+      "title": "Découvrez nos Robots Serveurs",
+      "subtitle": "Voyez comment nos robots peuvent transformer votre service",
+      "image1": "Robot serveur en action",
+      "image2": "Livraison automatique de plateaux",
+      "image3": "Service client amélioré"
+    },
+    "cta": {
+      "title": "Prêt à révolutionner votre service ?",
+      "subtitle": "Contactez-nous pour découvrir comment nos robots serveurs peuvent améliorer votre entreprise",
+      "button": "Demander une démonstration"
+    }
+  },
+  "deliveryManagement": {
+    "hero": {
+      "badge": "APPLICATION COURSIER",
+      "title": "Système de Gestion des Commandes Coursier",
+      "subtitle": "Planifiez les commandes, consultez les détails, acceptez facilement les paiements",
+      "cta": "Demander un devis"
+    },
+    "orderManagement": {
+      "badge": "GESTION DES COMMANDES",
+      "title": "Livrez rapidement les commandes !",
+      "subtitle": "Gestion AyaPos Coursier - Application de Suivi des Commandes"
+    },
+    "features": {
+      "orderDetails": {
+        "title": "Détails de la Commande",
+        "description": "Vous pouvez consulter les détails des commandes qui vous sont attribuées. De cette façon, vous pouvez minimiser les risques d'erreur lors de la livraison. Personne ne veut recevoir un gâteau alors qu'il attend une pizza."
+      },
+      "mapView": {
+        "title": "Voir l'emplacement sur la carte",
+        "description": "Avec l'application Coursier, vous pouvez voir l'emplacement où vous devez livrer la commande sur la carte. Vous pouvez ainsi déterminer votre itinéraire pour aller à la bonne adresse par le chemin le plus court."
+      },
+      "callCustomer": {
+        "title": "Appeler le client",
+        "description": "En cas de situation défavorable ou si vous avez des questions sur la commande, vous pouvez appeler le client et communiquer avec lui."
+      }
+    },
+    "payment": {
+      "badge": "PAIEMENTS",
+      "title": "Accepter les paiements très facilement !",
+      "subtitle": "Suivi AyaPos Coursier - Système de Gestion Restaurant",
+      "cash": {
+        "title": "Paiements en espèces",
+        "description": "Grâce à l'utilisation facile de l'application Coursier, vous pouvez accepter les paiements en espèces des commandes en un seul toucher."
+      },
+      "card": {
+        "title": "Paiements par carte de crédit",
+        "description": "Avec l'infrastructure avancée de l'application AyaPos Coursier, vous pouvez utiliser un code QR pour accepter les paiements par carte de crédit. Laissez votre client scanner le code QR et le paiement se fait en quelques secondes."
+      },
+      "security": {
+        "title": "Infrastructure 100% sécurisée",
+        "description": "Avec un certificat SSL 256 bits, toutes vos transactions et mouvements sont effectués en toute sécurité."
+      }
+    },
+    "courier": {
+      "badge": "POUR LES COURSIERS",
+      "title": "Indispensable pour les coursiers !",
+      "subtitle": "Gestion des Commandes AyaPos - Logiciel de Suivi Coursier",
+      "reports": {
+        "title": "Consulter les rapports quotidiens",
+        "description": "Avec l'application AyaPos Coursier, vous pouvez obtenir des rapports quotidiens des coursiers. Vous pouvez obtenir des informations sur le nombre de commandes, la distance totale, les durées et les paiements."
+      },
+      "status": {
+        "title": "Statuts disponible et occupé",
+        "description": "Avec l'application Coursier, vous pouvez définir le statut du coursier. Lorsque vous n'êtes pas disponible, vous pouvez sélectionner le statut 'Occupé' et informer l'entreprise."
+      },
+      "notifications": {
+        "title": "Son de notification de commande",
+        "description": "Si vous activez le son de notification via l'application, vous recevrez une notification sonore lorsqu'une commande vous est attribuée. De cette façon, vous ne manquerez pas de commandes et vous pourrez augmenter la satisfaction client."
+      }
+    },
+    "systemFeatures": {
+      "title": "Caractéristiques du Système",
+      "subtitle": "Tout ce dont vous avez besoin pour gérer efficacement vos livraisons"
+    },
+    "system": {
+      "mobile": {
+        "title": "Système de Gestion Mobile",
+        "description": "AyaPos Manager est une application de gestion mobile qui vous permet de gérer votre entreprise depuis des téléphones iPhone et Android."
+      },
+      "cloud": {
+        "title": "Infrastructure Cloud",
+        "description": "Grâce à la plateforme cloud AyaPos Manager, gérez vos produits, ventes, stocks et comptes clients depuis votre poche, accédez instantanément aux rapports consolidés de vos succursales."
+      },
+      "analytics": {
+        "title": "Rapports et Analyses Avancés",
+        "description": "Examinez vos rapports de fin de journée, de ventes, de stocks et de comptes clients en temps réel. Améliorez l'état de votre entreprise en comparant vos ventes avec des analyses visuelles."
+      },
+      "accounts": {
+        "title": "Gérer les Comptes Clients",
+        "description": "Créez vos comptes clients, suivez vos créances et dettes. Gérez vos clients en examinant les mouvements de caisse qui ont eu lieu pendant la journée."
+      }
+    },
+    "tracking": {
+      "badge": "SUIVI EN TEMPS RÉEL",
+      "title": "Suivez vos livraisons en temps réel",
+      "description1": "Avec le système de suivi en temps réel d'AyaPos, vous pouvez suivre la position de vos coursiers sur une carte et surveiller l'état de toutes vos commandes.",
+      "description2": "Optimisez vos itinéraires de livraison, réduisez les temps d'attente et augmentez la satisfaction client grâce à un suivi précis et en temps réel.",
+      "feature1": "Suivi GPS en direct",
+      "feature2": "Optimisation des itinéraires",
+      "feature3": "Notifications automatiques"
+    },
+    "cta": {
+      "title": "Prêt à optimiser vos livraisons ?",
+      "subtitle": "Contactez-nous pour découvrir comment notre système de gestion des livraisons peut améliorer votre efficacité",
+      "button": "Demander une démonstration"
+    }
+  },
+  "webPortal": {
+    "hero": {
+      "badge": "PORTAIL WEB AYAPOS",
+      "title": "Système de Gestion en Ligne",
+      "subtitle": "Gérez à distance, accédez instantanément aux rapports de ventes et de stocks",
+      "cta": "Demander un devis"
+    },
+    "reportsSection": {
+      "badge": "RAPPORTS ET ANALYSES",
+      "title": "Accédez instantanément à vos rapports",
+      "subtitle": "Rapports de fin de journée, ventes, personnel, comptes clients et stocks instantanément disponibles"
+    },
+    "reports": {
+      "instant": {
+        "title": "Rapports instantanés et périodiques",
+        "description": "Le système de rapports et d'analyses en ligne AyaPos Portal présente vos données sous forme d'analyses visuelles en plus des rapports instantanés et périodiques, vous aidant à prendre les bonnes décisions et à développer votre entreprise."
+      },
+      "central": {
+        "title": "Système de rapports centralisé",
+        "description": "Grâce au système de gestion et de rapports centralisés AyaPos, vous pouvez gérer toutes vos succursales depuis un seul compte et consulter les rapports consolidés et comparatifs sur le même écran."
+      }
+    },
+    "remoteManagement": {
+      "badge": "GESTION À DISTANCE",
+      "title": "Gérez votre entreprise à distance avec AyaPos Portal",
+      "subtitle": "Gérez toutes les informations définissant votre entreprise depuis votre bureau"
+    },
+    "management": {
+      "remote": {
+        "title": "Configuration à distance, mise à jour automatique",
+        "description": "Configurez à distance toutes les informations et paramètres de votre entreprise et de vos appareils avec n'importe quel appareil connecté à Internet, mettez-les à jour quand vous le souhaitez. Ajoutez de nouveaux produits, modifiez les prix. Toutes les informations sont automatiquement transférées vers vos tablettes et appareils POS."
+      },
+      "auto": {
+        "title": "Gérez vos systèmes POS depuis un centre unique",
+        "description": "AyaPos Portal est la solution de gestion centralisée qui vous permet de gérer à distance avec un seul compte le système d'automatisation de restaurant de votre entreprise."
+      },
+      "unified": {
+        "title": "Gestion unifiée complète",
+        "description": "Incluant le système POS mobile, les menus tablettes, les terminaux serveur, ainsi que les systèmes de menu numérique, de commande mobile et de paiement mobile fonctionnant sur les smartphones de vos clients."
+      }
+    },
+    "dayEnd": {
+      "badge": "RAPPORTS DE FIN DE JOURNÉE",
+      "title": "Consultez vos rapports de fin de journée",
+      "description1": "Vous pouvez examiner combien de ventes ont été effectuées en espèces ou par carte de crédit pendant la journée, combien de vos clients ont bénéficié de réductions ou les produits retournés.",
+      "description2": "Avec le menu puissant d'AyaPos Portal, accédez aux rapports de fin de journée, vous pouvez suivre les paiements en espèces, par carte de crédit ou sur compte effectués pendant la journée.",
+      "description3": "Vos rapports sont stockés quotidiennement dans la base de données AyaPos, vous pouvez accéder instantanément à vos rapports de fin de journée de n'importe quelle date quand vous le souhaitez."
+    },
+    "settings": {
+      "badge": "PARAMÈTRES SYSTÈME",
+      "title": "Améliorez votre portail avec les paramètres système",
+      "subtitle": "Gérez mieux votre entreprise avec de nombreux paramètres",
+      "general": {
+        "title": "Paramètres généraux",
+        "description": "Depuis votre portail, vous pouvez définir la devise et la langue des produits que vous vendez. Avec les paramètres POS, vous pouvez sélectionner les types de paiement, appliquer des étiquettes de réduction. Vous pouvez également organiser les paramètres de gestion de stock via AyaPos Portal."
+      },
+      "order": {
+        "title": "Paramètres de commande",
+        "description": "Dans la section paramètres d'AyaPos Portal, vous pouvez activer vos commandes pour le paiement et la commande en ligne, définir votre montant minimum de commande et vos frais de service, organiser les informations nécessaires pour les ventes via les plateformes de livraison."
+      }
+    },
+    "featuresGrid": {
+      "title": "Caractéristiques",
+      "subtitle": "Tout ce dont vous avez besoin pour gérer votre entreprise"
+    },
+    "features": {
+      "reports": {
+        "title": "Rapports et Analyses Avancés",
+        "description": "Examinez vos rapports de fin de journée, de ventes, de stocks et de comptes clients en temps réel. Améliorez la situation de votre entreprise en comparant vos ventes avec des analyses visuelles."
+      },
+      "management": {
+        "title": "Système de Gestion en Ligne",
+        "description": "Avec AyaPos Portal, vous pouvez gérer votre entreprise à distance avec n'importe quel appareil connecté à Internet. Connectez-vous à AyaPos Portal et accédez à vos informations à tout moment, de n'importe où."
+      },
+      "central": {
+        "title": "Système de Gestion Centralisée",
+        "description": "Grâce au système de gestion centralisée d'AyaPos Portal, gérez vos produits, prix, personnel et stocks depuis un centre unique, accédez aux rapports de ventes consolidés de vos succursales avec un seul compte."
+      },
+      "compatible": {
+        "title": "Compatible avec tous les Navigateurs",
+        "description": "Vous pouvez accéder rapidement à AyaPos Portal depuis des ordinateurs, tablettes ou smartphones connectés à Internet et gérer facilement vos succursales en même temps."
+      }
+    },
+    "cta": {
+      "title": "Prêt à gérer votre entreprise en ligne ?",
+      "subtitle": "Contactez-nous pour découvrir comment AyaPos Portal peut transformer votre gestion",
+      "button": "Demander une démonstration"
+    }
+  },
+  "mobileReports": {
+    "hero": {
+      "badge": "RAPPORTS MOBILES AYAPOS",
+      "title": "Application de Rapports Mobiles",
+      "subtitle": "Accédez instantanément aux rapports de ventes et aux analyses visuelles depuis votre poche",
+      "cta": "Voir les démos"
+    },
+    "summarySection": {
+      "badge": "RAPPORTS RÉSUMÉS",
+      "title": "Rapports résumés et graphiques visuels",
+      "subtitle": "Examinez les rapports résumés et les analyses visuelles concernant les produits les plus vendus, la fin de journée, l'état de la caisse et les stocks"
+    },
+    "summary": {
+      "bestSellers": {
+        "title": "Produits les plus vendus",
+        "description": "Visualisez en résumé les produits les plus vendus dans votre entreprise pendant la journée, augmentez vos ventes en organisant des campagnes et promotions sur les produits ciblés."
+      },
+      "dayEnd": {
+        "title": "Rapport de fin de journée et de caisse",
+        "description": "Accédez au résumé de vos informations de ventes et de chiffre d'affaires de fin de journée, à vos informations de paiement en espèces, devises, carte de crédit, tickets restaurant, etc. dans votre caisse."
+      },
+      "stock": {
+        "title": "Rapports de stock",
+        "description": "Examinez l'état des stocks de vos produits, semi-produits et matières premières, vérifiez vos stocks avec les entrées/sorties de stock et les comptages d'inventaire."
+      },
+      "insights": {
+        "title": "Informations résumées",
+        "description": "AyaPos Boss vous présente des informations telles que le gain moyen et le nombre de couverts réalisés par votre entreprise au cours des 7 derniers jours."
+      }
+    },
+    "productSection": {
+      "badge": "GESTION DES PRODUITS",
+      "title": "Gérez vos produits avec AyaPos Boss",
+      "subtitle": "Consultez tous les détails de vos produits depuis votre application mobile"
+    },
+    "products": {
+      "track": {
+        "title": "Suivez vos produits",
+        "description": "Depuis l'application AyaPos Boss, vous pouvez cliquer sur un produit pour voir sa photo, son nom, son prix, son code-barres, sa quantité de calories, son temps de préparation, sa description, ses sous-catégories et indiquer si le produit est disponible ou non."
+      },
+      "search": {
+        "title": "Recherche de produits",
+        "description": "Sur la page produits de l'application AyaPos Boss, vous pouvez accéder à l'écran de recherche en cliquant sur le bouton de recherche dans le coin supérieur droit. Dans cette zone, vous pouvez accéder rapidement et facilement à un produit en écrivant son nom."
+      },
+      "design": {
+        "title": "Design simple et épuré",
+        "description": "L'application AyaPos Boss a un design extrêmement simple et épuré. Pour ne pas compliquer la page des produits, elle maintient cette structure et vous offre un espace de travail plus confortable."
+      }
+    },
+    "business": {
+      "badge": "GESTION D'ENTREPRISE",
+      "title": "Gérez votre entreprise depuis votre poche avec AyaPos Boss !",
+      "description1": "Accédez à vos rapports de fin de journée, de caisse, de ventes, de comptes clients et de stocks depuis les smartphones. Comparez vos ventes périodiques avec des analyses visuelles.",
+      "description2": "AyaPos Boss vous permet d'accéder en temps réel à toutes vos ventes réalisées sur votre système POS mobile et transférées vers la plateforme cloud. Vous pouvez consulter instantanément de nombreux rapports tels que fin de journée, caisse, ventes, stocks et comptes clients.",
+      "description3": "Grâce à la plateforme cloud mobile AyaPos, vous accédez en quelques secondes aux graphiques visuels de vos ventes quotidiennes, hebdomadaires, mensuelles et annuelles. Vous pouvez analyser l'état actuel de votre entreprise en comparant vos ventes périodiques et développer votre activité en prenant les bonnes décisions."
+    },
+    "settings": {
+      "badge": "PARAMÈTRES",
+      "title": "Effectuez des modifications dans votre application avec AyaPos Boss !",
+      "account": {
+        "title": "Paramètres du compte et paramètres généraux",
+        "description": "Dans la section paramètres du compte de la page paramètres d'AyaPos Boss, vous pouvez définir votre nom d'utilisateur et votre mot de passe. Depuis les paramètres généraux, vous pouvez régler l'heure mondiale et organiser à quelle heure les rapports de fin de journée doivent être pris."
+      },
+      "pos": {
+        "title": "Paramètres POS et de langue",
+        "description": "Avec les paramètres POS, vous pouvez activer ou désactiver le service de commande et de paiement en ligne de l'appareil POS utilisé dans votre entreprise. Avec les paramètres de langue, vous pouvez utiliser votre application patron AyaPos dans différentes langues."
+      }
+    },
+    "featuresGrid": {
+      "title": "Caractéristiques",
+      "subtitle": "Tout ce dont vous avez besoin dans votre poche"
+    },
+    "features": {
+      "mobile": {
+        "title": "Système de Gestion Mobile",
+        "description": "AyaPos Boss est une application de gestion mobile qui vous permet de gérer votre entreprise depuis les téléphones iPhone et Android. Téléchargez immédiatement depuis App Store et Google Play."
+      },
+      "cloud": {
+        "title": "Infrastructure Cloud",
+        "description": "Grâce à la plateforme cloud AyaPos Boss, gérez vos produits, ventes, stocks et comptes clients depuis votre poche, accédez instantanément aux rapports consolidés de vos succursales."
+      },
+      "analytics": {
+        "title": "Rapports et Analyses Avancés",
+        "description": "Examinez vos rapports de fin de journée, de ventes, de stocks et de comptes clients en temps réel. Améliorez l'état de votre entreprise en comparant vos ventes avec des analyses visuelles."
+      },
+      "accounts": {
+        "title": "Gérer les Comptes Clients",
+        "description": "Créez vos comptes clients, suivez vos créances et dettes. Gérez vos clients en examinant les mouvements de caisse effectués pendant la journée."
+      }
+    },
+    "download": {
+      "title": "Téléchargez l'application Boss mobile pour l'essayer immédiatement !",
+      "subtitle": "Disponible sur iOS et Android"
+    },
+    "cta": {
+      "title": "Prêt à gérer depuis votre mobile ?",
+      "subtitle": "Téléchargez AyaPos Boss et gérez votre entreprise de n'importe où",
+      "button": "Demander une démonstration"
+    }
+  },
+  "stockManagement": {
+    "hero": {
+      "badge": "SISTEMI I MENAXHIMIT TË STOCKEVE",
+      "title": "Sistemi i Menaxhimit të Stockeve",
+      "subtitle": "Ndjekni stoket, prodhoni më efikasht. Menaxhoni stoket e produkteve dhe lëndëve të para nga një qendër unike.",
+      "cta": "Kërko një ofertë"
+    },
+    "benefitsSection": {
+      "badge": "PËRFITIMET",
+      "title": "Rritni efikasitetin, reduktoni humbjet dhe shpenzimet",
+      "subtitle": "Me sistemin e menaxhimit të stockeve AyaPos"
+    },
+    "benefits": {
+      "efficiency": {
+        "title": "Prodhim më efikas",
+        "description": "Me sistemin e menaxhimit të stockeve, mund të shqyrtoni përdorimin e lëndëve të para dhe produkteve dhe të përmirësoni fluksin tuaj të prodhimit për një prodhim më efikas."
+      },
+      "waste": {
+        "title": "Më pak humbje dhe shpenzime",
+        "description": "Falë një fluksi të prodhimit më të planifikuar, mund të minimizoni humbjet dhe shpenzimet që ndodhin gjatë prodhimit."
+      }
+    },
+    "recipeSection": {
+      "badge": "RECETAT",
+      "title": "Planifikoni recetat dhe fluksin tuaj të prodhimit",
+      "subtitle": "Përgatitni stokun me recetat e restorantit, kafesë ose barit tuaj"
+    },
+    "types": {
+      "simple": {
+        "title": "Stok i thjeshtë sipas nevojave",
+        "description": "Për bizneset e vogla dhe sipas nevojave, mund të regjistroni lehtësisht produktet tuaja njësi në sistem me një strukturë të thjeshtë stokesh dhe të shihni përdorimin e tyre gjithashtu njësi."
+      },
+      "recipe": {
+        "title": "Stok i avancuar me receta",
+        "description": "Me menaxhimin e stokut AyaPos, mund të menaxhoni gjithashtu stokun e restorantit, kafesë ose barit tuaj me receta. Kështu, mund të kryeni analiza të detajuara të shpenzimeve."
+      }
+    },
+    "centralized": {
+      "badge": "MENAXHIMI QENDROR",
+      "title": "Shkoni në gjithçka nga një vend i vetëm",
+      "description1": "Me sistemin e menaxhimit të stokut AyaPos, nëse keni një ose njëqind degë. Mund të menaxhoni gjithçka nga një vend i vetëm dhe të mos hasni rezultate të papritura me analiza më të gjera.",
+      "stat1": "Kontroll qendror",
+      "stat2": "Qasje të vazhdueshme"
+    },
+    "featuresSection": {
+      "title": "Shkoni në gjithçka nga një vend i vetëm",
+      "subtitle": "Sistem i plotë menaxhimi të stokut"
+    },
+    "management": {
+      "movements": {
+        "title": "Ndjekni lëvizjet tuaja të stokut",
+        "description": "Krijoni llogaritë tuaja të klientëve, ndjekni borxhet dhe detyrimet lidhur me këto llogari. Shqyrtoni lëvizjet e kasës të realizuara gjatë ditës."
+      },
+      "counting": {
+        "title": "Kontrolloni numërimet e stokut tuaj",
+        "description": "Ndjekni stokun e produkteve dhe lëndëve të para, obseroni lëvizjet e stokut, kontrolloni stokun tuaj me numërime periodike."
+      }
+    },
+    "alert": {
+      "title": "Sistemi i alarmit të stokut",
+      "description": "Me sistemin e menaxhimit të stokut AyaPos, mund të ndjekni produktet dhe lëndët e para në stok dhe të shihni me kohë të ardhshme stokun që është përfunduar falë sistemit të alarmit.",
+      "cta": "Mësoni më shumë"
+    },
+    "cta": {
+      "title": "Gati për të optimizuar menaxhimin tuaj të stokut?",
+      "subtitle": "Na kontaktoni për të zbuluar se si sistemi ynë mund të përmirësojë rentabilitetin tuaj",
+      "button": "Kërko një demonstrim"
+    }
+  },
+  "centralizedManagement": {
+    "hero": {
+      "badge": "SISTEMI I MENAXHIMIT QENDROR",
+      "title": "Menaxhimi Qendror i Degëve",
+      "subtitle": "Kontroll, menaxhim dhe ndjekje përfundimtare. Ndjekni lehtësisht të gjitha bizneset tuaja nga një qendër e vetme.",
+      "cta": "Kërko një ofertë"
+    },
+    "quickSection": {
+      "title": "Qasje e shpejtë nga një vend i vetëm",
+      "subtitle": "Të gjitha degët tuaja nën kontroll"
+    },
+    "quick": {
+      "menus": {
+        "title": "Menaxhoni menu tuajat",
+        "description": "Menaxhoni të gjitha menu të degëve nga një vend i vetëm. Përditësoni çmimet kur të dëshiron dhe aplikoni ato në të gjitha degët."
+      },
+      "movements": {
+        "title": "Kontrolloni lëvizjet",
+        "description": "Shqyrtoni lëvizjet ditore, mujore ose për periudhën e zgjedhur të degëve tuaja. Analizoni raportet."
+      },
+      "branches": {
+        "title": "Ndjekni degët tuaja",
+        "description": "Nëse keni dy ose njëqind degë. Ndjekni të gjitha degët tuaja nga një qendër e vetme. Zhvilloni aktivitetin tuaj."
+      }
+    },
+    "controlSection": {
+      "badge": "KONTROLLI I PLOTË",
+      "title": "Supervizoni, ndërhyni",
+      "subtitle": "Kudo që të jeni, ndjekni të gjitha degët tuaja në detaje"
+    },
+    "control": {
+      "supervise": {
+        "title": "Supervizoni, ndërhyni",
+        "description": "Kudo që të jeni, ndjekni të gjitha degët tuaja në detaje. Supervizoni lëvizjet e kasës. Shqyrtoni raportet, mos lejoni asgjë rastësore."
+      },
+      "update": {
+        "title": "Përditësoni çmimet me një klik",
+        "description": "Organizoni shpejt çmimet dhe detajet e produkteve të degëve tuaja. Aplikoni ndryshimet që bëni në të gjitha degët me një klik."
+      },
+      "accounts": {
+        "title": "Shqyrtoni llogaritë dhe kasat",
+        "description": "Shqyrtoni lëvizjet e kasës, llogaritë e klientëve që janë regjistruar në biznesin tuaj. Ndjekni të gjitha transaksionet nga një ekran të vetëm."
+      }
+    },
+    "allBranches": {
+      "badge": "TË GJITHA DEGËT TUAJA",
+      "title": "Të gjitha degët tuaja nën kontroll",
+      "subtitle": "Menaxhim i plotë nga një tabelë kontrolli"
+    },
+    "operational": {
+      "control": {
+        "title": "Kontrolloni të gjitha operacionet",
+        "description": "Menaxhoni të gjitha operacionet e degëve tuaja nga një ekran të vetëm. Organizoni menu, modifikoni planet e organizimit, supervizoni stokun, ndjekni stafin, shqyrtoni faturat dhe llogaritë e klientëve."
+      },
+      "remote": {
+        "title": "Kontrolloni nga çdo vend",
+        "description": "Vizualizoni dhe organizoni lehtësisht të gjitha detajet e degëve tuaja me një kompjuter ose telefon me lidhje Interneti. Të gjitha ndryshimet që bëni aplikohen automatikisht në degët tuaja."
+      },
+      "evaluate": {
+        "title": "Vlerësoni degët tuaja",
+        "description": "Shqyrtoni raportet tuaja kur të dëshroni. Analizoni të dhënat e degëve tuaja dhe vlerësoni performancën e tyre."
+      }
+    },
+    "reports": {
+      "badge": "RAPORTET DHE ANALIZAT",
+      "title": "Raportet dhe analizat",
+      "subtitle": "Shqyrtoni raportet e të gjitha degëve tuaja nga një qendër e vetme",
+      "instant": {
+        "title": "Raportet instant dhe periodike",
+        "description": "Me sistemin e menaxhimit qendror AyaPos, mund të shihni raportet për një periudhë të caktuar datash dhe raportet e gjendjes instant. Mund të kryeni gjithashtu analiza të lehta me raportet e vizualizuara."
+      },
+      "central": {
+        "title": "Sistemi i raportimit të centralizuar",
+        "description": "Mund të qaseni në raportet e të gjitha degëve nga një qendër e vetme dhe të krahasoni degët tuaja. Kështu, mund të merrni analiza të performancës së degëve."
+      }
+    },
+    "benefits": {
+      "stat1": "Më shpejt",
+      "stat2": "Qasje kudo",
+      "stat3": "Shikueshmëri të plotë"
+    },
+    "cta": {
+      "title": "Gati për të centralizuar menaxhimin tuaj?",
+      "subtitle": "Zbuloni se si të menaxhoni të gjitha degët tuaja nga një vend i vetëm",
+      "button": "Kërko një demonstrim"
+    }
+  },
+  "kioskPricing": {
+    "hero": {
+      "title": "Çmimet për Kioska Self-Order",
+      "subtitle": "Zgjidhni kioskën perfekte për biznesin tuaj. Instalim, konfigurim dhe trajnim përfshirë.",
+      "badge": "Dërgesë dhe instalim falas"
+    },
+    "recommended": "E rekomanduar",
+    "oneTime": "Pagesë e njëhershme",
+    "orderNow": "Porosit tani",
+    "models": {
+      "small": {
+        "name": "Kiosk Kompakt",
+        "size": "Përmasë e vogël - E përshtatshme për hapësira të vogla",
+        "screen": "Ekran prekje 15.6\"",
+        "features": [
+          "Ekran prekje me rezolutë të lartë 15.6\"",
+          "Procesor quad-core me performancë të lartë",
+          "Printer i integruar për tiketa termike",
+          "Lexues kartash bankare NFC",
+          "Mbështetje murale ose në këmbë",
+          "Dizajn kompakt dhe elegant",
+          "Interfacë AyaPos e parainstaluar",
+          "Garanci 2 vjet"
+        ]
+      },
+      "medium": {
+        "name": "Kiosk Standard",
+        "size": "Përmasë mesatare - Më i popullarizuari",
+        "screen": "Ekran prekje 21.5\"",
+        "features": [
+          "Ekran prekje Full HD 21.5\"",
+          "Procesor me performancë të lartë",
+          "Printer tikete me shpejtësi të lartë",
+          "Lexues kartash pa kontakt + kod QR",
+          "Mbështetje e rregullueshme në lartësi",
+          "Kllapa stereo të integruara",
+          "Dritë LED ambjental",
+          "Interfacë AyaPos premium",
+          "Personalizim ngjyrash",
+          "Garanci 3 vjet + mbështetje përparësore"
+        ]
+      },
+      "large": {
+        "name": "Kiosk Premium",
+        "size": "Përmasë e madhe - Maksimum ndikimi",
+        "screen": "Ekran prekje 32\"",
+        "features": [
+          "Ekran prekje 4K Ultra HD 32\"",
+          "Procesor i gjeneratës së fundit",
+          "Printer dyfish për tiketa",
+          "Terminal pagese të integruar multi-karta",
+          "Strukturë e forcimit premium",
+          "Sistem audio me besnikëri të lartë",
+          "Kamerë HD për analiza",
+          "Dritë LED RGB e personalizueshme",
+          "Skener kodesh bar",
+          "Interfacë AyaPos enterprise",
+          "Personalizim i plotë dizajni",
+          "Garanci 5 vjet + mbështetje të dedikuar 24/7"
+        ]
+      }
+    },
+    "included": {
+      "title": "Përfshirë me të gjitha kioskët",
+      "subtitle": "Shërbime dhe garanci për një instalim pa shqetësime"
+    },
+    "commonFeatures": {
+      "warranty": {
+        "title": "Garanci e zgjatur",
+        "description": "Nga 2 deri në 5 vjet në varësi të modelit me ndërhyrje on-site"
+      },
+      "support": {
+        "title": "Mbështetje teknike",
+        "description": "Asistencë telefonike dhe online në frëngjisht"
+      },
+      "installation": {
+        "title": "Instalim i përfshirë",
+        "description": "Dërgesë, instalim dhe konfigurim nga teknikerët tanë"
+      },
+      "software": {
+        "title": "Software AyaPos",
+        "description": "Licencë software e përfshirë me azhurnime falas"
+      }
+    },
+    "comparison": {
+      "title": "Tabela krahasuese",
+      "subtitle": "Krahasoni karakteristikat teknike të modeleve tona",
+      "feature": "Karakteristika",
+      "screenSize": "Përmasat e ekranit",
+      "touchscreen": "Ekran prekje",
+      "printer": "Printer tikete",
+      "cardReader": "Lexues kartash",
+      "speakers": "Kllapa",
+      "customization": "Personalizim",
+      "basic": "Bazik",
+      "advanced": "Avancuar",
+      "complete": "E Plotë"
+    },
+    "cta": {
+      "title": "Gati për të pajisur restorantin tuaj?",
+      "subtitle": "Ekspertët tanë janë këtu për t'ju ndihmuar me modelin më të mirë për aktivitetin tuaj",
+      "button": "Kërko një ofertë të personalizuar"
+    }
+  },
+  "orderSystemPricing": {
+    "hero": {
+      "badge": "ZGJERIMI I SISTEMIT TË POROSISË",
+      "title": "Çmimet për Sistem të Porosisë në Internet",
+      "subtitle": "Shtoni modulin e porosisë në internet në sistemin tuaj ekzistues POS. Rritni shitjet tuaja me 40% në mesatare.",
+      "trial": "14 ditë provë falas përfshira"
+    },
+    "perMonth": "në muaj",
+    "recommended": "E rekomanduar",
+    "selectPlan": "Zgjidh këtë paketë",
+    "plansSection": {
+      "title": "Zgjidhni paketën tuaj",
+      "subtitle": "Zgjerimi që integrohet perfekt në sistemin tuaj POS AyaPos"
+    },
+    "plans": {
+      "basic": {
+        "name": "Paketa Esenciale",
+        "description": "Për restorante dhe kafene të vogla",
+        "features": [
+          "Derisa në 200 porosi/muaj",
+          "Website për porosi responsive",
+          "Menu dixhitale e personalizueshme",
+          "Njoftime me email",
+          "Pagesë në internet e sigurt",
+          "Integrim automatik POS",
+          "Mbështetje me email"
+        ]
+      },
+      "standard": {
+        "name": "Paketa Business",
+        "description": "Ideale për restorante mesatare",
+        "features": [
+          "Derisa në 1000 porosi/muaj",
+          "Aplikacion mobil të dedikuar",
+          "Menu me foto HD pa limit",
+          "Njoftime SMS + Email",
+          "Program besnikërie të integruar",
+          "Kod promocional dhe zbritje",
+          "Statistika të avancuara",
+          "Mbështetje përparësore",
+          "0% komision për shitjet"
+        ]
+      },
+      "premium": {
+        "name": "Paketa Enterprise",
+        "description": "Për zinxhirë dhe franshiza",
+        "features": [
+          "Porosi të pakufizuara",
+          "Aplikacione iOS dhe Android",
+          "Multi-restorante / degë",
+          "API e personalizuar",
+          "Chatbot IA të integruar",
+          "Automatizimi i marketingut",
+          "Testimi A/B të menusë",
+          "Analiza parashikuese",
+          "Menaxher llogarish i dedikuar",
+          "SLA 99.9% e garantuar",
+          "Trajnimi i ekipit i përfshirë"
+        ]
+      }
+    },
+    "benefitsSection": {
+      "title": "Pse të shtoni sistemin e porosisë?",
+      "subtitle": "Përfitime të matshme për biznesin tuaj"
+    },
+    "benefits": {
+      "sales": {
+        "title": "Rritni shitjet tuaja",
+        "description": "+40% të ardhura në mesatare falë porosive në internet 24/7"
+      },
+      "customers": {
+        "title": "Fidelozoni klientët tuaj",
+        "description": "Program besnikërie dhe histori porosish automatike"
+      },
+      "automation": {
+        "title": "Automatizim i plotë",
+        "description": "Porositë vijnë direkt në sistemin tuaj POS"
+      },
+      "integration": {
+        "title": "Integrim perfekt",
+        "description": "Integron natyrshëm me sistemin tuaj POS AyaPos ekzistues"
+      }
+    },
+    "faq": {
+      "title": "Pyetje të shpeshta",
+      "q1": {
+        "question": "Si funksionon integrimi me POS-in tim?",
+        "answer": "Sistemi i porosisë integrohet automatikisht me POS-in tuaj AyaPos. Porositë në internet shfaqen menjëherë në ekranin tuaj të kuzhinës, si porositë në vend."
+      },
+      "q2": {
+        "question": "A mund të ndryshoj paketën më vonë?",
+        "answer": "Po, mund të përmirësoni ose ulni paketën tuaj në çdo kohë. Ndryshimet hyjnë në fuqi menjëherë."
+      },
+      "q3": {
+        "question": "A ka tarifa instalimi?",
+        "answer": "Jo, instalimi dhe konfigurimi janë përfshirë në të gjitha paketat. Ekipi ynë ju ndihmon për instalimin."
+      }
+    },
+    "cta": {
+      "title": "Gati për të rritur shitjet tuaja në internet?",
+      "subtitle": "Filloni provën tuaj falas 14 ditore, pa kartë krediti",
+      "button": "Filloni provën falas"
+    }
+  },
+  "deliveryServicePricing": {
+    "hero": {
+      "badge": "ZGJERIMI I SHËRBIMIT TË DËRGESËS",
+      "title": "Çmimet për Shërbimin e Dërgesës",
+      "subtitle": "Shtoni modulin e menaxhimit të dërgeseve në sistemin tuaj POS. Menaxhoni kurierët tuaj dhe optimizoni turnet e punës.",
+      "trial": "Muaji i parë falas"
+    },
+    "perMonth": "në muaj",
+    "recommended": "E rekomanduar",
+    "selectPlan": "Zgjidh këtë paketë",
+    "plansSection": {
+      "title": "Zgjidhni paketën tuaj",
+      "subtitle": "Zgjerimi i menaxhimit të dërgeseve për sistemin tuaj POS AyaPos"
+    },
+    "plans": {
+      "starter": {
+        "name": "Paketa Starter",
+        "description": "Për të filluar dërgimet",
+        "features": [
+          "Derisa në 200 dërgime/muaj",
+          "Maksimumi 2 kurierë",
+          "Ndjekje GPS në kohë reale",
+          "Njoftime për klientët me SMS",
+          "Llogaritje automatike e distancave",
+          "Mbështetje me email"
+        ]
+      },
+      "business": {
+        "name": "Paketa Business",
+        "description": "Për shërbim dërgese aktiv",
+        "features": [
+          "Derisa në 1000 dërgime/muaj",
+          "Maksimumi 10 kurierë",
+          "Optimizimi i turneve me IA",
+          "Aplikacion për kurierët të dedikuar",
+          "Sistem vlerësimi për klientët",
+          "Raporte performancash",
+          "Pagesa për kurierët e integruar",
+          "Mbështetje me telefon + chat"
+        ]
+      },
+      "enterprise": {
+        "name": "Paketa Enterprise",
+        "description": "Për flota të mëdha",
+        "features": [
+          "Dërgime të pakufizuara",
+          "Kurierë të pakufizuar",
+          "Dispatching inteligjent",
+          "Zona e dërgesës multiple",
+          "Integrim me Uber Eats/Deliveroo",
+          "Parashikimet e kërkesës me IA",
+          "API e plotë",
+          "Pult menaxheri",
+          "Trajnimi për ekipin",
+          "Mbështetje të dedikuar 24/7"
+        ]
+      }
+    },
+    "benefitsSection": {
+      "title": "Pse të shtoni shërbimin e dërgesës?",
+      "subtitle": "Mjete profesionale për menaxhimin e dërgimeve tuaja"
+    },
+    "benefits": {
+      "speed": {
+        "title": "Dërgime më të shpejta",
+        "description": "Optimizimi automatik i itinerareve për të reduktuar kohët"
+      },
+      "satisfaction": {
+        "title": "Klientë të kënaqur",
+        "description": "Ndjekje në kohë reale dhe njoftime automatike"
+      },
+      "revenue": {
+        "title": "Të ardhura të optimizuara",
+        "description": "Reduktoni kostot tuaja të dërgesës me 30% në mesatare"
+      },
+      "reliability": {
+        "title": "Siguri maksimale",
+        "description": "Më pak gabime, më shumë kontroll mbi dërgimet tuaja"
+      }
+    },
+    "comparison": {
+      "title": "Tabela krahasuese e paketave",
+      "feature": "Karakteristika",
+      "orders": "Dërgimet e përfshira",
+      "tracking": "Ndjekje GPS",
+      "couriers": "Numri i kurierëve",
+      "support": "Mbështetje për klientët"
+    },
+    "cta": {
+      "title": "Gati për të optimizuar dërgimet tuaja?",
+      "subtitle": "Muaji i parë falas për të testuar shërbimin pa angazhim",
+      "button": "Filloni tani"
+    }
+  },
+  "waiterTerminalPricing": {
+    "hero": {
+      "badge": "ZGJERIMI I TERMINALIT TË KËRKESES",
+      "title": "Çmimet për Terminalin e Kërkesës",
+      "subtitle": "Pajisni kamerierët tuaj me tableta për një marrje porosish ultra të shpejtë. Rritni efikasitetin e shërbimit tuaj.",
+      "trial": "Provë falas për 30 ditë"
+    },
+    "perMonth": "në muaj",
+    "oneTime": "Pagesë e njëhershme",
+    "recommended": "E rekomanduar",
+    "selectPlan": "Zgjidh këtë paketë",
+    "addToCart": "Shto në karrocë",
+    "plansSection": {
+      "title": "Paketat e softuerëve mujore",
+      "subtitle": "Zgjerimi i Terminalit të Kërkesës për sistemin tuaj POS AyaPos"
+    },
+    "plans": {
+      "starter": {
+        "name": "Paketa Starter",
+        "description": "Për restorante të vogla",
+        "features": [
+          "Aplikacion mobil për kamerierë",
+          "Marrje porosish në tavolinë",
+          "Sinkronizim në kohë reale",
+          "Dërgesë direkte në kuzhinë",
+          "Menaxhimi bazik i tavolinave",
+          "Pagesa në tavolinë",
+          "Mbështetje me email"
+        ]
+      },
+      "professional": {
+        "name": "Paketa Profesionale",
+        "description": "Për restorante të mesme/për të mëdha",
+        "features": [
+          "Të gjitha karakteristikat e Starter",
+          "Plan i sallës interaktiv",
+          "Menaxhimi i rezervimeve",
+          "Ndjekja e kohës së pritjes",
+          "Shënime speciale për kuzhinën",
+          "Transferi i tavolinave",
+          "Menaxhimi i llogarive të ndara",
+          "Raporte performancash",
+          "Mbështetje përparësore në chat"
+        ]
+      },
+      "enterprise": {
+        "name": "Paketa Enterprise",
+        "description": "Për zinxhirë dhe grupe të mëdha",
+        "features": [
+          "Të gjitha karakteristikat e Pro",
+          "Multi-restorante/degë",
+          "Menaxhimi i ekipeve të kamerierëve",
+          "Sistem garancie për kamerierët",
+          "Analizë e avancuar për çdo kamerier",
+          "Sugjerime për shitje me IA",
+          "Integrimi me kalendarin",
+          "Mod i avancuar offline",
+          "Trajnim të plotë për ekipin",
+          "API e personalizuar",
+          "Mbështetje të dedikuar 24/7"
+        ]
+      }
+    },
+    "hardwareSection": {
+      "title": "Pajisje opsionale",
+      "subtitle": "Tableta dhe aksesorë profesionalë të disponueshëm për blerje"
+    },
+    "hardware": {
+      "tablet": {
+        "name": "Tableta Profesionale 10\"",
+        "description": "Tabletë Android të rikthyer për përdorim intensiv",
+        "features": [
+          "Ekran 10\" i papërshkueshëm dhe i qëndrueshëm",
+          "Bateri me jetë të gjatë (12 orë)",
+          "Qese mbrojtëse e përfshirë",
+          "Mbështetje ergonomike për brez"
+        ]
+      },
+      "printer": {
+        "name": "Printer Portativ",
+        "description": "Printer mobil për llogari në tavolinë",
+        "features": [
+          "Printim tiketi pa tela",
+          "Bateri e rimbushshme",
+          "E përshtatshme për iOS dhe Android"
+        ]
+      }
+    },
+    "benefitsSection": {
+      "title": "Pse të pajisni kamerierët tuaj?",
+      "subtitle": "Përfitime të dukshme për shërbimin tuaj"
+    },
+    "benefits": {
+      "efficiency": {
+        "title": "Shërbim më të shpejtë",
+        "description": "Reduktoni me 40% kohën ndërmjet porosisë dhe dërgimit në kuzhinë"
+      },
+      "speed": {
+        "title": "Rrotullim të përshpejtuar",
+        "description": "Shërbeni më shumë kliente gjatë orëve të pikut"
+      },
+      "errors": {
+        "title": "Zero gabime",
+        "description": "Eliminoni gabimet e transkriptionit dhe harrimet"
+      },
+      "management": {
+        "title": "Menaxhim i lehtësuar",
+        "description": "Ndjekni performancën e çdo kamerieri në kohë reale"
+      }
+    },
+    "comparison": {
+      "title": "Tabela krahasuese e paketave",
+      "feature": "Karakteristika",
+      "tablets": "Tableta të përfshira",
+      "tables": "Numri i tavolinave",
+      "kitchen": "Ekrani i kuzhinës",
+      "analytics": "Analizë",
+      "support": "Mbështetje për klientët",
+      "basic": "Bazik",
+      "advanced": "Avancuar",
+      "complete": "E Plotë"
+    },
+    "cta": {
+      "title": "Gati për të modernizuar shërbimin tuaj?",
+      "subtitle": "Testoni falas për 30 ditë, pa angazhim",
+      "button": "Filloni provën falas"
+    }
+  },
+  "hardwareDevices": {
+    "hero": {
+      "badge": "KATALOGU I PËRBITJES",
+      "title": "Pajisje dhe Aparatë POS",
+      "subtitle": "Të gjitha pajisjet dhe aksesorët që ju nevojiten për biznesin tuaj. Pajisje profesionale të cilësisë së lartë."
+    },
+    "categories": {
+      "all": "Të gjitha",
+      "pos": "Terminalet POS",
+      "kiosk": "Kioskat",
+      "printers": "Printerat",
+      "accessories": "Aksesorët"
+    },
+    "devices": {
+      "sunmiD3Pro": "Ekran prekje 15.6 inç, Android 11, procesor me performancë të lartë",
+      "sunmiD3Mini": "Ekran prekje 10.1 inç, kompakt dhe i fuqishëm",
+      "iMinSwan": "Terminal POS Android premium me ekran prekje kapacitiv",
+      "iMinD3": "Zgjidhja e plotë POS me printer të integruar",
+      "iMinD2": "Terminal kompakt ideal për hapësira të vogla",
+      "iMinD1": "Terminal POS ekonomik me të gjitha funksionalitetet",
+      "wintecAnypos": "Kiosk vetë-shërbimi vertikal 15.6 inç",
+      "wintecSelfpos10": "Kiosk vertikal për porosi të shpejta",
+      "wintecSelfpos70": "Kiosk i madh 32 inç për impakt maksimal vizual",
+      "paxSk800": "Kiosk profesional 23.8 inç",
+      "thermalPrinter": "Printer Termik POS",
+      "thermalPrinterDesc": "Printim i shpejtë dhe të qetë, i përshtatshëm për të gjitha sistemet",
+      "labelPrinter": "Printer Etiketash Kod-Bari",
+      "labelPrinterDesc": "Kompakt dhe e lehtë për t'u përdorur për etiketat e produkteve",
+      "scaleLabel": "Pesha me Printer Etiketash",
+      "scaleLabelDesc": "Maturim të saktë dhe të besueshëm me printim kod-bari",
+      "barcodeWired": "Lexues Kod-Bari me Tel",
+      "barcodeWiredDesc": "Lexues profesional për kasë",
+      "barcodeWireless": "Lexues Kod-Bari pa Tel",
+      "barcodeWirelessDesc": "Autonomi baterie 30 orë, distancë 100m",
+      "cashDrawer": "Tiroir-Caisse Metalik",
+      "cashDrawerDesc": "Konstruktim të fortë dhe të qëndrueshëm në metal të forcuar",
+      "cardReader": "Lexues Kartash RFID",
+      "cardReaderDesc": "Plug & Play, i përshtatshëm për kartat pa kontakt",
+      "pavoN86": "Terminal pagese mobil HD me NFC",
+      "waiterHandheld": "Terminal për Kamerierë Portativ",
+      "waiterHandheldDesc": "Ekran HD IPS 5 inç, ideal për marrjen e porosive në lëvizje",
+      "paxA920Pro": "Terminal mobil profesional 5.5 inç"
+    },
+    "requestQuote": "Kërko një ofertë",
+    "features": {
+      "title": "Pse të zgjidhni pajisjet tona?",
+      "subtitle": "Pajisje profesionale me shërbim të plotë",
+      "quality": {
+        "title": "Cilësi Premium",
+        "description": "Pajisje profesionale nga marka të njohura ndërkombëtarisht"
+      },
+      "warranty": {
+        "title": "Garanci e Zgjatur",
+        "description": "Garanci prodhuesi nga 2 deri në 5 vjet sipas modeleve"
+      },
+      "support": {
+        "title": "Mbështetje Teknik",
+        "description": "Asistencë telefonike dhe në vend në rast nevoje"
+      },
+      "delivery": {
+        "title": "Dërgesë & Instalimi",
+        "description": "Dërgesë e shpejtë dhe instalim nga teknikët tanë"
+      }
+    },
+    "cta": {
+      "title": "Keni nevojë për këshilla për pajisjen tuaj?",
+      "subtitle": "Ekspertët tanë ju ndihmojnë të zgjidhni pajisjen e përshtatshme për nevojat tuaja",
+      "button": "Kontaktoni ekspertët tanë"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "Rreth AyaPos",
+      "subtitle": "Ne jemi një biznes inovativ i kushtuar transformimit digjital të restoranteve. Misioni ynë: të thjeshtojmë menaxhimin e biznesit tuaj me zgjidhje moderne dhe intuitive POS."
+    },
+    "stats": {
+      "clients": "Klientë të Kënaqur",
+      "years": "Vite Përshtatje",
+      "team": "Ekspertë në Shërbimin Tuaj",
+      "satisfaction": "Shkalla e Kënaqësisë"
+    },
+    "story": {
+      "title": "Historia Jonë",
+      "paragraph1": "E themeluar në 2010, AyaPos lindi nga dëshira për të modernizuar sektorin e restoranteve. Ne filluam me një vizion të thjeshtë: të krijojmë mjete teknologjike të aksesueshme për të gjithë restorantet, pavarësisht nga madhësia e biznesit të tyre.",
+      "paragraph2": "Gjatë viteve, ne zhvilluam një suite të plotë zgjidhjesh POS që kombinojnë inovacionin, thjeshtësinë e përdorimit dhe besueshmërinë. Sistemet tona sot janë të integruara në më shumë se 5000 restorante, kafene, bare dhe subjekte në të gjithë Francën dhe Europën.",
+      "paragraph3": "Ekipi ynë i pasionuar punon çdo ditë për të përmirësuar produktet tona dhe për të ndihmuar klientët tanë në suksesin e tyre. Ne besojmë se teknologjia duhet të jetë në shërbim të njerëzve, dhe jo e kundërta."
+    },
+    "valuesSection": {
+      "title": "Vlerat Tona",
+      "subtitle": "Ato që udhëheqin veprimtarinë tonë çdo ditë"
+    },
+    "values": {
+      "innovation": {
+        "title": "Inovacioni",
+        "description": "Ne investojmë vazhdimisht në R&D për t'ju ofruar teknologjitë më të avancuara"
+      },
+      "customer": {
+        "title": "Dëgjimi i Klientit",
+        "description": "Nevojat tuaja janë në qendër të zhvillimeve tona. Ne dëgjojmë dhe veprojmë"
+      },
+      "quality": {
+        "title": "Cilësia",
+        "description": "Pajisje premium, softuerë të fuqishëm dhe mbështetje teknike të shkëlqyer"
+      },
+      "efficiency": {
+        "title": "Efikasiteti",
+        "description": "Zgjidhje të menduara për të kursyer kohën dhe për të rritur rentabilitetin tuaj"
+      }
+    },
+    "timeline": {
+      "title": "Historia Jonë",
+      "subtitle": "Hapat e mëdhenj të zhvillimit tonë",
+      "2010": {
+        "title": "Krijimi i AyaPos",
+        "description": "Lançimi i sistemit tonë të parë POS për restorante me 50 klientë në vitin e parë"
+      },
+      "2015": {
+        "title": "Zgjerimi Kombëtar",
+        "description": "Hapja e 5 zyrave rajonale dhe lançimi i aplikacionit mobil për kamerierë"
+      },
+      "2020": {
+        "title": "Inovacioni në Cloud",
+        "description": "Migrimi i plotë në cloud dhe lançimi i kioskeve të reja të vetë-shërbimit"
+      },
+      "2024": {
+        "title": "Inteligjenca Artificiale",
+        "description": "Integrimi i IA për parashikimin e shitjeve dhe menaxhimin e optimizuar të stokut"
+      }
+    },
+    "mission": {
+      "title": "Misioni Ynë",
+      "description": "Të mbështesim restorantet në transformimin e tyre digjital duke u ofruar mjete të thjeshta, të fuqishme dhe të përballueshme. Duam që çdo biznes, nga kafeneja e vogël deri te restoranti i madh, të mund të përdorë teknologjitë e njëjta si zinxhirët e mëdhenj.",
+      "badge1": "Inovacioni i Vazhdueshëm",
+      "badge2": "Mbështetje të Dedikuar",
+      "badge3": "Bashkësi Aktiv"
+    }
+  },
+  "blog": {
+    "hero": {
+      "title": "Blog AyaPos",
+      "subtitle": "Lajme, këshilla dhe tendenca nga restoranti modern"
+    },
+    "categories": {
+      "all": "Të gjitha artikujt",
+      "news": "Lajme",
+      "tips": "Këshilla",
+      "technology": "Teknologji",
+      "success": "Histori Suksesi"
+    },
+    "readMore": "Lexoni më shumë",
+    "articles": {
+      "article1": {
+        "title": "AyaPos lançon gamën e re të kioskeve të vetë-shërbimit",
+        "excerpt": "Zbuloni kiosket tona të reja me ekran 32 inç dhe ndërfaqe ultra-intuitive. Një revolucion për përvojën e klientit në ushqimin e shpejtë."
+      },
+      "article2": {
+        "title": "10 Këshilla për të optimizuar shërbimin tuaj në periudhën e pikut",
+        "excerpt": "Si ta menaxhoni fluksin në orët e ngarkesës? Ekspertët tanë ndajmë praktikat më të mira për të mbajtur një shërbim me cilësi edhe kur është e mbushur."
+      },
+      "article3": {
+        "title": "Inteligjenca Artificiale në shërbim të restoranteve",
+        "excerpt": "Si mund t'ju ndihmojë IA të parashikoni shitjet, optimizoni stoket dhe personalizoni përvojën e klientit. Zbuloni funksionalitetet e reja të AyaPos."
+      },
+      "article4": {
+        "title": "Histori Suksesi: Bistrot Moderne trefishon të ardhurat",
+        "excerpt": "Takim me Jean Dupont, i cili shndërroi restorantin e tij tradicional në një biznes modern falë zgjidhjeve të AyaPos. Një dëshmi frymëzuese."
+      },
+      "article5": {
+        "title": "Reducimi i shpenzimeve të ushqimit falë teknologjisë",
+        "excerpt": "Sistema ynë inteligjent i menaxhimit të stokut ju ndihmon të reduktoni humbjet tuaja me 40%. Zbuloni si të optimizoni blerjet dhe të kufizoni shpenzimet."
+      },
+      "article6": {
+        "title": "Kodi QR dhe porosia në internet: pritshmëritë e reja të klientëve",
+        "excerpt": "Zakonet e konsumit po evolucionojnë. 73% e klientëve preferojnë të porosisin nëpërmjet kodit QR. Si të përshtateni me këto tendenca të reja?"
+      }
+    },
+    "newsletter": {
+      "title": "Qëndroni të Informuar",
+      "subtitle": "Merrni artikujt dhe këshillat tona më të fundit direkt në kutinë tuaj të postës",
+      "placeholder": "Adresa juaj e email-it",
+      "button": "Abonohu"
+    }
+  }
+}
